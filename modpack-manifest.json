@@ -1,0 +1,258 @@
+{
+  "name": "Seals of Malakor",
+  "version": "1.0.0",
+  "minecraftVersion": "1.21.1",
+  "loader": "neoforge",
+  "recommendedRamGb": 8,
+  "minRamGb": 6,
+  "description": "Conflict-free 1.21.1 NeoForge RPG modpack with 45+ dimensions (including Lost Cities, AoA3, DivineRPG, Ad Astra, Twilight Forest, Aether, Undergarden, Eternal Starlight), multi-phase bosses, magic schools, combat overhaul, dragons (griefing disabled), and unified 26.x backports (Sulfur Caves, Ice Caves, Pale Garden, Happy Ghast, Copper Age).",
+  "mods": {
+    "modrinth": [
+      { "slug": "sodium", "category": "performance", "note": "Official NeoForge 1.21.1 renderer (do NOT add Embeddium or OptiFine)" },
+      { "slug": "iris", "category": "performance", "note": "Shader support for Sodium (OptiFine shader replacement)" },
+      { "slug": "entity-model-features", "category": "performance", "note": "OptiFine CEM (custom entity models) replacement" },
+      { "slug": "entitytexturefeatures", "category": "performance", "note": "OptiFine custom/random/emissive entity textures replacement" },
+      { "slug": "just-zoom", "category": "qol", "note": "OptiFine zoom key (C) replacement" },
+      { "slug": "ryoamiclights", "category": "performance", "note": "OptiFine dynamic handheld lighting replacement" },
+      { "slug": "fusion-connected-textures", "category": "performance", "note": "Connected glass/textures replacement" },
+      { "slug": "lithium", "category": "performance", "note": "Physics, AI, and chunk tick optimization" },
+      { "slug": "ferrite-core", "category": "performance", "note": "Memory usage reduction" },
+      { "slug": "modernfix", "category": "performance", "note": "Startup speed, RAM savings, and bugfixes" },
+      { "slug": "entityculling", "category": "performance", "note": "Skips rendering hidden entities and block entities" },
+      { "slug": "immediatelyfast", "category": "performance", "note": "HUD, text, and batch rendering speedups" },
+      { "slug": "badoptimizations", "category": "performance", "note": "Extra client micro-optimizations" },
+      { "slug": "dynamic-fps", "category": "performance", "note": "Cuts CPU/GPU/RAM usage while minimized or idle" },
+      { "slug": "moreculling", "category": "performance", "note": "Skips rendering hidden block faces for big FPS and VRAM savings" },
+      { "slug": "noisiumed", "category": "performance", "note": "Faster chunk generation and lower RAM spikes" },
+      { "slug": "clumps", "category": "performance", "note": "Merges XP orbs to eliminate post-boss lag spikes" },
+      { "slug": "ai-improvements", "category": "performance", "note": "Reduces mob AI tick overhead with 500+ modded creatures" },
+      { "slug": "structure-layout-optimizer", "category": "performance", "note": "Faster jigsaw structure placement during worldgen" },
+      { "slug": "chunky", "category": "performance", "note": "Pre-generate chunks via /chunky to remove exploration lag" },
+
+      { "slug": "lithostitched", "category": "worldgen", "note": "Required worldgen compatibility layer for Terralith" },
+      { "slug": "terralith", "category": "worldgen", "note": "Overworld terrain and vanilla-block biome overhaul" },
+      { "slug": "biomes-o-plenty", "category": "worldgen", "note": "Single custom-block biome mod (do NOT add Oh The Biomes We've Gone)" },
+      { "slug": "alexs-caves-continued", "category": "worldgen", "note": "6 massive underground ecosystems (Primordial Caves with dinosaurs and trees, Abyssal Chasm, Forlorn Hollows, Magnetic, Toxic, Candy Cavity); requires CodxLib (auto-installed) and runs cleanly with Alex's Mobs Continued" },
+      { "slug": "yungs-cave-biomes", "category": "worldgen", "note": "Adds Frosted Caves and Lost Caves underground ecosystems" },
+      { "slug": "sparsestructures", "category": "worldgen", "note": "Spreads structures apart to prevent crowding" },
+      { "slug": "dungeons-and-taverns", "category": "structures", "note": "Overworld/Nether structures and taverns" },
+      { "slug": "when-dungeons-arise", "category": "structures", "note": "Large fortress and dungeon landmarks" },
+      { "slug": "towns-and-towers", "category": "structures", "note": "Expanded villages, pillager outposts, and ships" },
+      { "slug": "yungs-better-dungeons", "category": "structures", "note": "Overhauled vanilla dungeons" },
+      { "slug": "yungs-better-mineshafts", "category": "structures", "note": "Overhauled mineshafts" },
+      { "slug": "yungs-better-strongholds", "category": "structures", "note": "Overhauled strongholds" },
+      { "slug": "yungs-better-nether-fortresses", "category": "structures", "note": "Overhauled Nether fortresses" },
+      { "slug": "yungs-better-end-island", "category": "structures", "note": "Overhauled central End dragon arena (pairs cleanly with BetterEnd: New Dawn)" },
+      { "slug": "yungs-better-ocean-monuments", "category": "structures", "note": "Overhauled ocean monuments" },
+      { "slug": "yungs-better-desert-temples", "category": "structures", "note": "Overhauled desert temples" },
+      { "slug": "yungs-better-jungle-temples", "category": "structures", "note": "Overhauled jungle temples" },
+      { "slug": "yungs-better-witch-huts", "category": "structures", "note": "Overhauled witch huts" },
+      { "slug": "when-dungeons-arise-seven-seas", "category": "structures", "note": "Pirate ships and sea fortress dungeons" },
+      { "slug": "structory", "category": "structures", "note": "Atmospheric ruins, firetowers, cottages, and graveyards (Stardust Labs)" },
+      { "slug": "explorify", "category": "structures", "note": "Fantasy towers, crypts, and vanilla+ dungeons" },
+      { "slug": "repurposed-structures-forge", "category": "structures", "note": "Biome-specific variants of dungeons, temples, fortresses, and villages" },
+      { "slug": "betternether-neoforge", "category": "dimensions", "note": "Native 1.21.1 NeoForge BetterNether port (replaced Incendium to avoid Nether worldgen clashes; auto-pulls BCLib/WunderLib/WorldWeaver New Dawn)" },
+      { "slug": "betterend-neoforge", "category": "dimensions", "note": "Native 1.21.1 NeoForge BetterEnd port (biomes, flora, mobs, gear; pairs cleanly with YUNG's Better End Island)" },
+
+      { "slug": "aether", "category": "dimensions", "note": "Sky dimension with Valkyrie and Sun Spirit bosses" },
+      { "slug": "aeroblender", "category": "library", "note": "Required biome blender for Deep Aether + The Aether" },
+      { "slug": "deep-aether", "category": "dimensions", "note": "Major expansion adding new biomes, dungeons, and boss to The Aether" },
+      { "slug": "the-undergarden", "category": "dimensions", "note": "Subterranean realm with Forgotten Guardian boss" },
+      { "slug": "deeperdarker", "category": "dimensions", "note": "The Otherside dimension beyond the Ancient City portal" },
+      { "slug": "eternal-starlight", "category": "dimensions", "note": "Starlight dimension with multiple multi-phase bosses" },
+      { "slug": "the-bumblezone", "category": "dimensions", "note": "Giant bee dimension with unique gear and events" },
+      { "slug": "the-lost-cities", "category": "dimensions", "note": "RLCraft-style ruined skyscraper city dimension (accessible via bed portal, leaves Overworld intact)" },
+      { "slug": "tropicraft", "category": "dimensions", "note": "Tropical island dimension with unique gear and mobs" },
+      { "slug": "voidscape", "category": "dimensions", "note": "Surreal void dimension below bedrock" },
+      { "slug": "ad-astra", "category": "dimensions", "note": "5 space dimensions (Moon, Mars, Venus, Mercury, Glacio) plus orbit stations" },
+      { "slug": "geckolib", "category": "library", "note": "Explicitly included for Advent of Ascension (AoA3) and animated bosses" },
+
+      { "slug": "l_enders-cataclysm", "category": "bosses", "note": "Massive multi-phase bosses (requires Lionfish API + Curios)" },
+      { "slug": "mowzies-mobs", "category": "bosses", "note": "Animated bosses and fantasy creatures" },
+      { "slug": "bosses-of-mass-destruction-forge", "category": "bosses", "note": "NeoForge/Forge port of Night Lich, Gauntlet, Void Blossom, Obsidilith" },
+      { "slug": "borninchaos", "category": "mobs", "note": "Horror mobs, mini-bosses, weapons, and armor" },
+      { "slug": "naturalist", "category": "mobs", "note": "Ambient wildlife across biomes" },
+      { "slug": "alexs-mobs-continued", "category": "mobs", "note": "Community 1.21.1 NeoForge port of Alex's Mobs" },
+
+      { "slug": "irons-spells-n-spellbooks", "category": "magic", "note": "RPG spellcasting, schools, staffs, wizard bosses" },
+      { "slug": "cataclysm-spellbooks", "category": "magic", "note": "Crossover spells and gear linking Cataclysm + Iron's Spells" },
+      { "slug": "spellbooks-of-twilight-irons-spells-x-the-twilight-forest-add", "category": "magic", "note": "Crossover spells linking Twilight Forest + Iron's Spells" },
+      { "slug": "ars-nouveau", "category": "magic", "note": "Custom spell glyph crafting, rituals, and familiars" },
+      { "slug": "occultism", "category": "magic", "note": "Spirit summoning, rituals, and storage magic" },
+      { "slug": "goety", "category": "magic", "note": "Dark arts, necromancy, rituals, minions, and Apostle/Vizier bosses" },
+      { "slug": "goety-cataclysm", "category": "magic", "note": "Crossover linking Goety dark magic with L_Ender's Cataclysm bosses" },
+      { "slug": "cult-of-azazel", "category": "magic", "note": "Demon cult mod with altars, summoning circles, sacrifices, and demon bosses" },
+      { "slug": "sons-of-sins", "category": "bosses", "note": "Seven Deadly Sins demon bosses, dark rituals, and cursed gear" },
+      { "slug": "malum", "category": "magic", "note": "Soul/spirit occult magic, ritual altars, and dark relics" },
+      { "slug": "lodestonelib", "category": "library", "note": "Required library for Malum" },
+      { "slug": "evilcraft", "category": "magic", "note": "Blood magic, vengeance spirits, dark altars, and cursed tools" },
+      { "slug": "forbidden-arcanus", "category": "magic", "note": "Dark ritual forging (Hephaestus Forge), souls, and forbidden relics" },
+      { "slug": "the-graveyard-fabric", "category": "structures", "note": "Haunted crypts, undead mobs, and Corrupted Champion boss" },
+
+      { "slug": "curios", "category": "equipment", "note": "Accessory slot API required by multiple mods" },
+      { "slug": "better-combat", "category": "equipment", "note": "Directional melee combat animations (do NOT add Epic Fight)" },
+      { "slug": "simply-swords", "category": "equipment", "note": "Unique swords and weapon classes with Better Combat support" },
+      { "slug": "simplymore", "category": "equipment", "note": "Expands Simply Swords with dozens more unique RPG weapon types" },
+      { "slug": "champions-unofficial", "category": "mobs", "note": "Turns rare mobs across every dimension into tiered elite mini-bosses with guaranteed extra loot" },
+      { "slug": "epic-knights-shields-armor-and-weapons", "category": "equipment", "note": "Historical medieval armor sets, shields, and polearms" },
+      { "slug": "artifacts", "category": "equipment", "note": "Exploration trinkets and curios" },
+      { "slug": "relics-mod", "category": "equipment", "note": "Upgradeable RPG relics" },
+      { "slug": "shatterbyte-lib", "category": "library", "note": "Required OctoLib dependency for Relics" },
+      { "slug": "apotheosis", "category": "equipment", "note": "Modular affixes, gems, reforging, and endgame loot" },
+
+      { "slug": "jei", "category": "qol", "note": "Recipe and item browser" },
+      { "slug": "mezzconfig", "category": "library", "note": "Required config library for JEI" },
+      { "slug": "jade", "category": "qol", "note": "In-world block and mob tooltip HUD" },
+      { "slug": "xaeros-minimap", "category": "qol", "note": "Minimap with waypoints and entity radar" },
+      { "slug": "xaeros-world-map", "category": "qol", "note": "Fullscreen world map synced with Xaero's Minimap" },
+      { "slug": "sophisticated-backpacks", "category": "qol", "note": "Upgradeable backpacks" },
+      { "slug": "waystones", "category": "qol", "note": "Fast travel across biomes and dimensions" },
+      { "slug": "corpse", "category": "qol", "note": "Safe death item recovery" },
+      { "slug": "lootr", "category": "qol", "note": "Per-player instanced dungeon loot chests" },
+
+      { "slug": "endrem", "category": "story", "note": "Requires 12 unique Eyes to open The End portal" },
+      { "slug": "kubejs", "category": "story", "note": "Enforces 8-Act hard dimension gates via overrides/kubejs/server_scripts/story_gates.js" },
+      { "slug": "boss-checklist", "category": "story", "note": "In-game tracker for defeated and remaining bosses" },
+      { "slug": "gateways-to-eternity", "category": "story", "note": "Wave-based combat gateway trials across realms (by Apotheosis author)" },
+      { "slug": "patchouli", "category": "story", "note": "Powers the custom Mythic Realms Field Guide tutorial book given on first spawn" }
+    ],
+    "curseforgeManual": [
+      {
+        "name": "MineUpdate - Backport",
+        "modId": "mineupdate",
+        "category": "backports",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/mineupdate-backport",
+        "requiredFileFilter": "NeoForge 1.21.1",
+        "note": "Unified backport for Sulfur Caves, Sulfur Cubes, Ice Caves (Deep Freeze), Dappled Forest, Pale Garden, Happy Ghast, Copper Age, Spring to Life, and Mounts of Mayhem."
+      },
+      {
+        "name": "The Twilight Forest",
+        "modId": "twilightforest",
+        "category": "dimensions",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest",
+        "requiredFileFilter": "NeoForge 1.21.1",
+        "note": "Progression-based twilight dimension required by Spellbooks Of Twilight."
+      },
+      {
+        "name": "IceAndFire Community Edition",
+        "modId": "iceandfire",
+        "category": "bosses",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/iceandfire-ce",
+        "requiredFileFilter": "NeoForge 1.21.1",
+        "note": "Fire, Ice, and Lightning dragons with griefing disabled via overrides/config/iceandfire-common.toml."
+      },
+      {
+        "name": "Uranus",
+        "modId": "uranus",
+        "category": "library",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/uranus",
+        "requiredFileFilter": "NeoForge 1.21.1",
+        "note": "Required runtime library for IceAndFire Community Edition."
+      },
+      {
+        "name": "Jupiter",
+        "modId": "jupiter",
+        "category": "library",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/jupiter",
+        "requiredFileFilter": "NeoForge 1.21.1",
+        "note": "Required config framework for IceAndFire Community Edition."
+      },
+      {
+        "name": "Advent of Ascension (Nevermine / AoA3)",
+        "modId": "aoa3",
+        "category": "dimensions",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/advent-of-ascension-nevermine",
+        "requiredFileFilter": "NeoForge 1.21.1",
+        "note": "20+ RPG dimensions, bosses, skills, weapons, and armor (requires GeckoLib, auto-installed by install-pack.ps1)."
+      },
+      {
+        "name": "DivineRPG (Official)",
+        "modId": "divinerpg",
+        "category": "dimensions",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/official-divinerpg",
+        "requiredFileFilter": "NeoForge 1.21.1",
+        "note": "8+ RPG dimensions (Eden, Wildwood, Apalachia, Skythern, Mortum, Iceika, Vethea, etc.), bosses, weapons, and armor."
+      },
+      {
+        "name": "FTB Quests (NeoForge)",
+        "modId": "ftbquests",
+        "category": "story",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-quests-neoforge",
+        "requiredFileFilter": "NeoForge 1.21.1",
+        "note": "Visual 8-Act story quest book loaded from overrides/config/ftbquests/quests/."
+      },
+      {
+        "name": "FTB Library (NeoForge)",
+        "modId": "ftblibrary",
+        "category": "library",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-library-neoforge",
+        "requiredFileFilter": "NeoForge 1.21.1",
+        "note": "Required dependency for FTB Quests and FTB Teams."
+      },
+      {
+        "name": "FTB Teams (NeoForge)",
+        "modId": "ftbteams",
+        "category": "library",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-teams-neoforge",
+        "requiredFileFilter": "NeoForge 1.21.1",
+        "note": "Required dependency for FTB Quests team progression."
+      },
+      {
+        "name": "AllTheLeaks (Memory Leak Fix)",
+        "modId": "alltheleaks",
+        "category": "performance",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/alltheleaks",
+        "requiredFileFilter": "NeoForge 1.21.1",
+        "note": "Fixes real 1.21.1 NeoForge memory leaks so RAM stays flat over long play sessions."
+      }
+    ]
+  },
+  "bannedModIds": [
+    { "id": "optifine", "reason": "Breaks NeoForge rendering and clashes with Sodium." },
+    { "id": "embeddium", "reason": "Duplicates Sodium on 1.21.1 NeoForge and causes mixin crashes." },
+    { "id": "oculus", "reason": "Duplicates Iris when using official Sodium." },
+    { "id": "epicfight", "reason": "Clashes with Better Combat animations and modded boss hitboxes." },
+    { "id": "connectormod", "reason": "Sinytra Connector destabilizes native NeoForge packs." },
+    { "id": "connector", "reason": "Sinytra Connector destabilizes native NeoForge packs." },
+    { "id": "biomeswevegone", "reason": "Duplicates Biomes O' Plenty worldgen and wood/flora sets." },
+    { "id": "byg", "reason": "Duplicates Biomes O' Plenty worldgen and wood/flora sets." },
+    { "id": "incendium", "reason": "Overlaps BetterNether: New Dawn Nether biome worldgen without a compat patch." }
+  ],
+  "configChecks": [
+    {
+      "path": "config/iceandfire-common.toml",
+      "pattern": "\"Dragon Griefing\"\\s*=\\s*2",
+      "description": "Dragon Griefing must be set to 2 (no block destruction)."
+    },
+    {
+      "path": "config/sparsestructures.json5",
+      "pattern": "spreadFactor\\s*:\\s*[0-9]+(\\.[0-9]+)?",
+      "description": "Sparse Structures spreadFactor must be configured."
+    },
+    {
+      "path": "kubejs/server_scripts/story_gates.js",
+      "pattern": "ENABLE_STORY_GATES",
+      "description": "KubeJS 8-Act story gate script must be installed."
+    },
+    {
+      "path": "config/ftbquests/quests/data.snbt",
+      "pattern": "Seals of Malakor",
+      "description": "FTB Quests 8-Act story book data must be installed."
+    },
+    {
+      "path": "kubejs/data/mythic_realms/patchouli_books/field_guide/book.json",
+      "pattern": "\"use_resource_pack\"\\s*:\\s*true",
+      "description": "Patchouli field guide must set use_resource_pack=true for 1.21.1."
+    },
+    {
+      "path": "kubejs/data/mythic_realms/dimension/throne_of_seals.json",
+      "pattern": "mythic_realms:throne_of_seals",
+      "description": "Final boss dimension JSON must be present."
+    },
+    {
+      "path": "config/modernfix-mixins.properties",
+      "pattern": "mixin\\.perf\\.dynamic_resources=true",
+      "description": "ModernFix dynamic resources must be enabled for low-RAM systems."
+    }
+  ]
+}
