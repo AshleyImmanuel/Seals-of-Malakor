@@ -1,0 +1,14 @@
+{
+  // Global multiplier applied to structure spacing and separation.
+  // 1.8 prevents overlapping/crowded structures with Terralith + Biomes O' Plenty + full structure suite.
+  // Run /dumpstructuresets in-game to inspect exact names for customSpreadFactors.
+  spreadFactor: 1.8,
+
+  customSpreadFactors: [
+    // Keep vanilla villages reasonably accessible near spawn
+    {
+      name: "minecraft:villages",
+      spreadFactor: 1.1
+    }
+  ]
+}

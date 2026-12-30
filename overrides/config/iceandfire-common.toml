@@ -1,0 +1,9 @@
+[Dragons.Griefing]
+	# 0 = Default griefing, 1 = Break weak blocks only, 2 = No dragon griefing
+	"Dragon Griefing" = 2
+
+[world_generation]
+	# Keep dragon roosts, caves, and dangerous dens well away from world spawn
+	"Dangerous World Gen Distance From Spawn" = 800
+	# Space dangerous structures apart across Terralith and Biomes O' Plenty biomes
+	"World Gen Distance" = 250
