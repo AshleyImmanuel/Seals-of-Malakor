@@ -1,0 +1,106 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "act_03_sky_hive"
+	group: "1000000000000001"
+	icon: {
+		id: "minecraft:glowstone_dust"
+	}
+	id: "1300000000000001"
+	order_index: 2
+	quests: [
+		{
+			dependencies: ["1200000000000050"]
+			description: [
+				"Ascend to The Aether (and explore Deep Aether biomes)."
+				"Defeat Slider, Valkyrie Queen, and Sun Spirit."
+			]
+			id: "1300000000000010"
+			tasks: [{
+				dimension: "aether:the_aether"
+				id: "1300000000000011"
+				type: "dimension"
+			}]
+			title: "Sky Seal: The Aether"
+			x: -3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1200000000000050"]
+			description: [
+				"Throw an Ender Pearl at a Beehive to enter The Bumblezone."
+				"Run /story summon amber to face the Amber Sovereign — once protector of the Golden Swarm, now maddened by the shattered Amber Seal."
+			]
+			id: "1300000000000020"
+			tasks: [{
+				dimension: "the_bumblezone:the_bumblezone"
+				id: "1300000000000021"
+				type: "dimension"
+			}]
+			title: "Amber Seal: The Bumblezone"
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1200000000000050"]
+			description: [
+				"Travel to the tropical realm of Tropicraft."
+				"Run /story summon tide to face the Tide Marauder — drowned warlord who stole the Tide Seal to rule the Tropics."
+			]
+			id: "1300000000000030"
+			tasks: [{
+				dimension: "tropicraft:tropics"
+				id: "1300000000000031"
+				type: "dimension"
+			}]
+			title: "Tide Seal: Tropicraft"
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1300000000000010"]
+			description: [
+				"Defeat the Slider, Valkyrie Queen, and Sun Spirit."
+				"Tracked automatically by /story status."
+			]
+			id: "1300000000000040"
+			tasks: [{
+				id: "1300000000000041"
+				title: "Defeat Slider, Valkyrie Queen & Sun Spirit"
+				type: "checkmark"
+			}]
+			title: "Aether Guardians"
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"1300000000000020"
+				"1300000000000030"
+				"1300000000000040"
+			]
+			description: [
+				"Sky, Amber, and Tide shatter Seal III."
+				"The Undergarden, The Otherside, and Voidscape now open."
+			]
+			id: "1300000000000050"
+			rewards: [{
+				id: "1300000000000051"
+				type: "xp"
+				xp: 1200
+			}]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "Unlocks Act IV"
+			tasks: [{
+				id: "1300000000000052"
+				title: "Seal III Broken (/story status)"
+				type: "checkmark"
+			}]
+			title: "Seal III: Sky, Hive & Tide"
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+	title: "Act III: Sky, Hive & Tide"
+}

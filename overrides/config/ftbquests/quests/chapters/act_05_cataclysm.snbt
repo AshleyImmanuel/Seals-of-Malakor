@@ -1,0 +1,79 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "act_05_cataclysm"
+	group: "1000000000000001"
+	icon: {
+		id: "minecraft:ender_eye"
+	}
+	id: "1500000000000001"
+	order_index: 4
+	quests: [
+		{
+			dependencies: ["1400000000000050"]
+			description: [
+				"Open the End Portal with 12 unique End Remastered Eyes."
+				"Step into The End (overhauled by YUNG's Better End Island) and defeat the Ender Dragon."
+			]
+			id: "1500000000000010"
+			tasks: [
+				{
+					dimension: "minecraft:the_end"
+					id: "1500000000000011"
+					type: "dimension"
+				}
+				{
+					entity: "minecraft:ender_dragon"
+					id: "1500000000000012"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Fall of the Dragon"
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1500000000000010"]
+			description: [
+				"Conquer the remaining Cataclysm Titans:"
+				"Ender Guardian, The Harbinger, Ancient Remnant, and Maledictus."
+				"Tracked automatically by /story status."
+			]
+			id: "1500000000000020"
+			tasks: [{
+				id: "1500000000000021"
+				title: "Defeat Cataclysm Titans"
+				type: "checkmark"
+			}]
+			title: "End of Cataclysm"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1500000000000020"]
+			description: [
+				"Seal V shatters."
+				"The Lost Cities and all 5 Ad Astra planets now unlock."
+			]
+			id: "1500000000000030"
+			rewards: [{
+				id: "1500000000000031"
+				type: "xp"
+				xp: 2000
+			}]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "Unlocks Act VI"
+			tasks: [{
+				id: "1500000000000032"
+				title: "Seal V Broken (/story status)"
+				type: "checkmark"
+			}]
+			title: "Seal V: End of Cataclysm"
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+	title: "Act V: End of Cataclysm"
+}

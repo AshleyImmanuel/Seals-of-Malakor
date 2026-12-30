@@ -1,0 +1,93 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "act_07_starlight_divine"
+	group: "1000000000000001"
+	icon: {
+		id: "minecraft:amethyst_shard"
+	}
+	id: "1700000000000001"
+	order_index: 6
+	quests: [
+		{
+			dependencies: ["1600000000000040"]
+			description: [
+				"Step into Eternal Starlight and slay its Starlight Boss."
+			]
+			id: "1700000000000010"
+			tasks: [{
+				dimension: "eternal_starlight:starlight"
+				id: "1700000000000011"
+				type: "dimension"
+			}]
+			title: "Starlight Seal"
+			x: -3.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1600000000000040"]
+			description: [
+				"Enter DivineRPG's ladder starting with Eden and Wildwood, then push toward Apalachia, Skythern, Mortum, Iceika, and Vethea."
+			]
+			id: "1700000000000020"
+			tasks: [
+				{
+					dimension: "divinerpg:eden"
+					id: "1700000000000021"
+					type: "dimension"
+				}
+				{
+					dimension: "divinerpg:wildwood"
+					id: "1700000000000022"
+					type: "dimension"
+				}
+			]
+			title: "Divine Seal: Realms of Light & Shadow"
+			x: -3.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"1700000000000010"
+				"1700000000000020"
+			]
+			description: [
+				"Defeat an Eternal Starlight boss and a DivineRPG realm boss."
+				"Tracked automatically by /story status."
+			]
+			id: "1700000000000030"
+			tasks: [{
+				id: "1700000000000031"
+				title: "Defeat Starlight & DivineRPG Bosses"
+				type: "checkmark"
+			}]
+			title: "Guardians of the Light"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1700000000000030"]
+			description: [
+				"All 7 Seals are shattered. Advent of Ascension (AoA3) unlocks for the Final Act."
+			]
+			id: "1700000000000040"
+			rewards: [{
+				id: "1700000000000041"
+				type: "xp"
+				xp: 3500
+			}]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "Unlocks Act VIII (Final Act)"
+			tasks: [{
+				id: "1700000000000042"
+				title: "Seal VII Broken (/story status)"
+				type: "checkmark"
+			}]
+			title: "Seal VII: Starlight & Divine"
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+	title: "Act VII: Starlight & Divine"
+}

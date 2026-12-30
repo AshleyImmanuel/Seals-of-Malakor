@@ -1,0 +1,105 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "act_02_twilight_ash"
+	group: "1000000000000001"
+	icon: {
+		id: "minecraft:blaze_rod"
+	}
+	id: "1200000000000001"
+	order_index: 1
+	quests: [
+		{
+			dependencies: ["1100000000000050"]
+			description: [
+				"Enter the burning Nether reshaped by BetterNether: New Dawn."
+				"Claim the Ember Seal by conquering Ignis."
+			]
+			id: "1200000000000010"
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "1200000000000011"
+				type: "dimension"
+			}]
+			title: "Enter The Nether"
+			x: -3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1100000000000050"]
+			description: [
+				"Step through the veil into a forest trapped in eternal dusk."
+				"Its lords do not hate intruders — they are hiding the Dusk Seal from something older above the clouds."
+			]
+			id: "1200000000000020"
+			tasks: [{
+				dimension: "twilightforest:twilight_forest"
+				id: "1200000000000021"
+				type: "dimension"
+			}]
+			title: "Enter The Twilight Forest"
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1200000000000010"]
+			description: [
+				"Slay Ignis in the Burning Arena (L_Ender's Cataclysm)."
+				"Tracked automatically by /story status."
+			]
+			id: "1200000000000030"
+			tasks: [{
+				id: "1200000000000031"
+				title: "Defeat Ignis (Cataclysm)"
+				type: "checkmark"
+			}]
+			title: "Ember Seal: Ignis"
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1200000000000020"]
+			description: [
+				"Defeat Naga, Lich, Hydra, and Ur-Ghast in The Twilight Forest."
+				"Tracked automatically by /story status."
+			]
+			id: "1200000000000040"
+			tasks: [{
+				id: "1200000000000041"
+				title: "Defeat Naga, Lich, Hydra & Ur-Ghast"
+				type: "checkmark"
+			}]
+			title: "Dusk Seal: Twilight Lords"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1200000000000030"
+				"1200000000000040"
+			]
+			description: [
+				"Ember and Dusk shatter Seal II."
+				"The Aether, Deep Aether, The Bumblezone, and Tropicraft now open."
+			]
+			id: "1200000000000050"
+			rewards: [{
+				id: "1200000000000051"
+				type: "xp"
+				xp: 900
+			}]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "Unlocks Act III"
+			tasks: [{
+				id: "1200000000000052"
+				title: "Seal II Broken (/story status)"
+				type: "checkmark"
+			}]
+			title: "Seal II: Twilight & Ash"
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+	title: "Act II: Twilight & Ash"
+}

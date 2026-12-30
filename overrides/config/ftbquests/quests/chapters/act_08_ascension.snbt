@@ -1,0 +1,80 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "act_08_ascension"
+	group: "1000000000000001"
+	icon: {
+		id: "minecraft:nether_star"
+	}
+	id: "1800000000000001"
+	order_index: 7
+	quests: [
+		{
+			dependencies: ["1700000000000040"]
+			description: [
+				"All Seven Seals lie shattered behind you. The scattered fragments of the original multiverse converge here inside Advent of Ascension."
+				"Enter The Abyss and The Haven — the first echoes of the world that existed before the Crown broke."
+			]
+			id: "1800000000000010"
+			tasks: [
+				{
+					dimension: "aoa3:abyss"
+					id: "1800000000000011"
+					type: "dimension"
+				}
+				{
+					dimension: "aoa3:haven"
+					id: "1800000000000012"
+					type: "dimension"
+				}
+			]
+			title: "Enter AoA3 Realms"
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1800000000000010"]
+			description: [
+				"Walk every remaining AoA3 realm, fell its final lords, and then open the final gate with /story final."
+				"Step into the Throne of Seals — a void citadel suspended at the end of all worlds."
+			]
+			id: "1800000000000030"
+			tasks: [{
+				dimension: "mythic_realms:throne_of_seals"
+				id: "1800000000000031"
+				type: "dimension"
+			}]
+			title: "The Throne of Seals"
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1800000000000030"]
+			description: [
+				"Run /story summon malakor inside the Throne of Seals."
+				"Defeat Malakor, Architect of the Fracture, across all 3 phases to reforge the Crown of Realms."
+			]
+			id: "1800000000000020"
+			rewards: [{
+				id: "1800000000000021"
+				item: {
+					count: 1
+					id: "minecraft:totem_of_undying"
+				}
+				type: "item"
+			}]
+			shape: "gear"
+			size: 1.6d
+			subtitle: "Final Boss"
+			tasks: [{
+				id: "1800000000000022"
+				title: "Defeat Malakor (/story final)"
+				type: "checkmark"
+			}]
+			title: "Malakor & The Crown of Realms"
+			x: 2.5d
+			y: 0.0d
+		}
+	]
+	title: "Act VIII: Ascension"
+}

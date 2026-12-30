@@ -1,0 +1,17 @@
+{
+  "type": "mythic_realms:throne_of_seals",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "minecraft:the_void",
+      "layers": [
+        {
+          "height": 1,
+          "block": "minecraft:air"
+        }
+      ],
+      "lakes": false,
+      "features": false
+    }
+  }
+}
