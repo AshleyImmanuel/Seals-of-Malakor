@@ -1,0 +1,46 @@
+# Seals of Malakor
+
+> Open-source, conflict-free Minecraft 1.21.1 NeoForge RPG modpack with 147+ unique mods, 45+ dimensions, 110+ bosses, an 8-Act story campaign with hard dimension gates, cult and demon summoning magic, a custom Final Boss dimension, unified 2025/2026 vanilla backports (including Sulfur Caves and Deep Freeze), and a one-click TLauncher installer.
+
+## Key Facts
+- Name: Seals of Malakor
+- Repository: https://github.com/AshleyImmanuel/Seals-of-Malakor
+- License: MIT (modpack configuration, scripts, quests, guide book, and tooling only; third-party mods retain their authors' licenses)
+- Minecraft Version: 1.21.1 (Java Edition)
+- Mod Loader: NeoForge 21.1.269 (FML 4.0.46)
+- Launcher Compatibility: TLauncher (isolated `versions/Seals of Malakor/` profile with TL skins enabled) and manual NeoForge 1.21.1 instances
+- Total Mods: 149 JARs (147 unique mod IDs; 100 Modrinth entries + 11 CurseForge/FTB entries plus resolved libraries)
+- Recommended RAM: 5.5–6 GB on 8 GB PCs; 8–10 GB on 16+ GB PCs
+- Multiplayer: Supported (Lootr per-player chests, FTB Teams, 64-block co-op boss credit, Waystones, Corpse, Chunky)
+
+## Signature Features
+- **8-Act Story Campaign ("The Seven Seals"):** Powered by FTB Quests + KubeJS hard dimension gates (`overrides/kubejs/server_scripts/story_gates.js`). Every dimension and major boss is mandatory to unlock the next Act.
+- **15 Custom Bosses + Final Boss Dimension:** Includes 14 Realm Guardian bosses across Bumblezone, Tropicraft, Voidscape, The Lost Cities, and all 5 Ad Astra planets, plus multi-phase Final Boss `Malakor, Architect of the Fracture` inside the custom void arena dimension `mythic_realms:throne_of_seals`.
+- **In-Game Field Guide:** Auto-delivered Patchouli tutorial book (`Seals of Malakor Field Guide`) covering first 15 minutes, story chronicle, portals, combat, magic, cults, commands, and performance.
+- **Unified Vanilla Backports:** `MineUpdate - Backport` adds Sulfur Caves, Sulfur Cubes, Ice Caves (Deep Freeze), Dappled Forest, Pale Garden, Creaking, Happy Ghast, Copper Age, Spring to Life, and Mounts of Mayhem without overlapping backport conflicts.
+- **Cults, Demons & Dark Magic:** `Goety`, `Goety Cataclysm`, `Cult of Azazel`, `Sons of Sins`, `Malum`, `EvilCraft`, `Forbidden and Arcanus`, `Occultism`, `The Graveyard`, `Iron's Spells 'n Spellbooks`, and `Ars Nouveau`.
+- **45+ Dimensions & Underground Ecosystems:** `Advent of Ascension (AoA3)`, `DivineRPG`, `The Twilight Forest`, `The Aether` + `Deep Aether`, `The Undergarden`, `Deeper and Darker` (The Otherside), `Eternal Starlight`, `The Bumblezone`, `Tropicraft`, `Voidscape`, `The Lost Cities`, `Ad Astra` (5 planets), `BetterNether: New Dawn`, `BetterEnd: New Dawn`, `Alex's Caves Continued`, and `YUNG's Cave Biomes`.
+- **Dragons Without Base Destruction:** `IceAndFire Community Edition` configured with `"Dragon Griefing" = 2` and spawn distance `800`.
+- **Performance & OptiFine Replacement:** `Sodium`, `Iris`, `[EMF]`, `[ETF]`, `Just Zoom`, `RyoamicLights`, `Fusion`, `Lithium`, `FerriteCore`, `ModernFix` (`dynamic_resources=true`), `AllTheLeaks`, `Entity Culling`, `MoreCulling`, `ImmediatelyFast`, `BadOptimizations`, `Dynamic FPS`, `Noisiumed`, `Clumps`, `AI Improvements`, and `Chunky`.
+
+## Primary Files
+- [README.md](README.md): Complete overview, install steps, FAQ, commands, and troubleshooting.
+- [modpack-manifest.json](modpack-manifest.json): Single source of truth for all mod slugs, CurseForge entries, banned clash rules, and config checks.
+- [setup-friend.bat](setup-friend.bat): One-click Windows installer for friends using TLauncher.
+- [setup-friend.ps1](setup-friend.ps1): Automated NeoForge, Modrinth, CurseForge, FTB Maven, RAM, and config installer.
+- [install-pack.ps1](install-pack.ps1): Recursive Modrinth dependency downloader with SHA-512 verification.
+- [verify-pack.ps1](verify-pack.ps1): JAR validator checking duplicates, banned clash mods, embedded libraries, missing dependencies, and config safeguards.
+- [CURSEFORGE_CHECKLIST.md](CURSEFORGE_CHECKLIST.md): Manual reference list for the 11 CurseForge/FTB mods.
+- [CONTRIBUTING.md](CONTRIBUTING.md): Contributor rules and PR checklist.
+- [LICENSE](LICENSE): MIT license and third-party mod ownership notice.
+
+## In-Game Commands
+- `/story guide` — Re-claim the Seals of Malakor Field Guide.
+- `/story status` — Show all 7 Seals and Final Boss status.
+- `/story next` — Show remaining bosses and dimensions for the current Act.
+- `/story summon <key>` — Summon a custom Realm Guardian (`swarm`, `amber`, `reef`, `tide`, `hollow`, `void`, `ashen`, `sniper`, `ruin`, `lunar`, `mars`, `venus`, `mercury`, `starforge`, `malakor`).
+- `/story final` — Enter `mythic_realms:throne_of_seals` after breaking Seal VII.
+- `/story unlock seal_1` .. `seal_7` — Operator override to prevent softlocks.
+- `/story gate on|off` — Toggle hard dimension gating for free-roam mode.
+- `/kubejs errors` — Verify script health.
+- `/chunky radius 2000` then `/chunky start` — Pre-generate chunks for lag-free exploration.
