@@ -1,0 +1,19 @@
+# Never commit third-party mod JARs or generated runtime files
+dist/
+*.jar
+*.zip
+*.mrpack
+*.log
+*.bak
+*.bak-*
+mods/
+saves/
+logs/
+crash-reports/
+natives/
+.cache/
+.mixin.out/
+__pycache__/
+Thumbs.db
+desktop.ini
+.DS_Store
