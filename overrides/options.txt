@@ -1,0 +1,10 @@
+renderDistance:8
+simulationDistance:6
+entityDistanceScaling:0.75
+graphicsMode:0
+cloudStatus:"fast"
+particles:1
+enableVsync:true
+maxFps:120
+pauseOnLostFocus:false
+guiScale:2
