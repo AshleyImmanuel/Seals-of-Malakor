@@ -1,0 +1,23 @@
+{
+  "name": "Act Order & Portals",
+  "icon": "minecraft:obsidian",
+  "category": "mythic_realms:seven_seals",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Acts I - IV",
+      "text": "$(l)Act I (Overworld & Caves):$() Wither, Mowzie's boss, BOMD boss.$(br2)$(l)Act II (BetterNether & Twilight Forest):$() Ignis + Naga, Lich, Hydra, Ur-Ghast.$(br2)$(l)Act III (Sky, Hive & Tide):$() Aether bosses + Amber Sovereign (Bumblezone) + Tide Marauder (Tropicraft).$(br2)$(l)Act IV (Deep Abyss):$() Undergarden, Otherside, Void Sentinel (Voidscape), Warden, Alex's Caves boss, Leviathan."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Acts V - VIII",
+      "text": "$(l)Act V (The End):$() Needs $(l)12 unique End Remastered Eyes$(). BetterEnd + Ender Dragon + Cataclysm Titans.$(br2)$(l)Act VI (Ruin & Stars):$() Ruin Overseer (Lost Cities) + all 5 Ad Astra planets + Starforge Warden (Glacio) + 3 Dragons.$(br2)$(l)Act VII (Starlight & Divine):$() Eternal Starlight + DivineRPG realms and bosses.$(br2)$(l)Act VIII (Ascension):$() Advent of Ascension (AoA3) realms and endgame bosses."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "How to Enter Realms",
+      "text": "$(li)$(l)Twilight Forest:$() 2x2 water pool ringed by flowers; drop a diamond.$(li)$(l)Aether:$() Glowstone frame; light with water bucket.$(li)$(l)Bumblezone:$() Throw Ender Pearl at a Beehive.$(li)$(l)Undergarden:$() Stone Bricks frame; use Catalyst.$(li)$(l)Otherside:$() Clear Ancient City center frame with Heart of the Deep.$(li)$(l)Ad Astra:$() Build rockets and fuel them.$(br2)Use $(l)JEI$() to check exact portal/igniter recipes for Tropicraft, Voidscape, Lost Cities, DivineRPG, and AoA3."
+    }
+  ]
+}

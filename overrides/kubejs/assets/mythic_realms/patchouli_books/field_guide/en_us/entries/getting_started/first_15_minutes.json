@@ -1,0 +1,22 @@
+{
+  "name": "First 15 Minutes",
+  "icon": "minecraft:wooden_pickaxe",
+  "category": "mythic_realms:getting_started",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Welcome, Traveler!$()$(br2)Your goal is to break all $(l)Seven Seals$() and conquer every realm in order.$(br2)Open the $(l)FTB Quests$() book (top-left of your inventory) to view chapters, rewards, and lore. Type $(l)/story next$() anytime to see your exact next objective."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Early Survival Tools",
+      "text": "$(li)$(l)JEI$() (right of inventory): Press $(l)R$() for recipes, $(l)U$() for uses.$(li)$(l)Jade$(): Look at any block or mob to inspect it.$(li)$(l)Backpacks$(): Craft a Sophisticated Backpack early for loot.$(li)$(l)Waystones$(): Activate every Waystone you spot to fast-travel across dimensions.$(li)$(l)Corpse$(): When you die, your items stay safely inside your corpse.$(li)$(l)Lootr$(): Chests give separate loot per player."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Caves & New Vanilla",
+      "text": "Dig deep in the Overworld to find:$(br2)$(li)$(l)Sulfur Caves$() & $(l)Sulfur Cubes$() (26.2)$(li)$(l)Ice Caves$() & $(l)Frostbites$() (26.4)$(li)$(l)Pale Garden$(), $(l)Creakings$(), $(l)Happy Ghast$(), & $(l)Copper Age$()$(li)$(l)Alex's Caves$(): giant underground ecosystems like the dinosaur-filled $(l)Primordial Caves$()."
+    }
+  ]
+}

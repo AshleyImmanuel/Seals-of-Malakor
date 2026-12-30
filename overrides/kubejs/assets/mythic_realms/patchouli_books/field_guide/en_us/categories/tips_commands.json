@@ -1,0 +1,6 @@
+{
+  "name": "Commands & Performance",
+  "description": "Commands, pre-generation, lag fixes, and safe recovery tools.",
+  "icon": "minecraft:redstone",
+  "sortnum": 3
+}

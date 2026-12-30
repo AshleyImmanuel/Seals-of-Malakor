@@ -1,0 +1,33 @@
+{
+  "name": "Chronicle of the Seven Seals",
+  "icon": "minecraft:written_book",
+  "category": "mythic_realms:seven_seals",
+  "sortnum": -1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Prologue: The Shattered Crown",
+      "text": "Long before the first village, all realms rested beneath one sky, held together by the $(l)Crown of Realms$().$(br2)When the Architects pushed too deep into forbidden magic, the Crown split into $(l)Seven Seals$() — and the multiverse tore apart into isolated worlds. Each Seal chose a Warden to guard it against anyone reckless enough to reassemble it."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Acts I - II: Cracks & Ash",
+      "text": "$(l)Act I — The First Fracture:$() Tremors wake Sulfur Caves, Pale Gardens, and prehistoric beasts deep below. A fallen Warden's last note reads: 'The Seals are failing. Break them cleanly, or the void takes all.'$(br2)$(l)Act II — Ash & Eternal Dusk:$() Ignis chains the Ember Seal in BetterNether. The Twilight Lords trap their forest in endless dusk — not out of malice, but fear of what waits above."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Acts III - IV: Skies & Abyss",
+      "text": "$(l)Act III — Sky, Hive & Tide:$() In the Aether, Valkyries judge your worth. The Amber Sovereign weeps golden venom for the lost Crown. The Tide Marauder warns that the oceans remember the first flood.$(br2)$(l)Act IV — Below the World:$() The Undergarden, The Otherside, and Voidscape all whisper one truth: the End was locked not to cage the Dragon, but to hold back the Cataclysm Titans."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Acts V - VI: Old World & Stars",
+      "text": "$(l)Act V — Night of the Cataclysm:$() Twelve Eyes shatter the End barrier. The Dragon falls, the Titans wake, and reality tears upward — exposing the skyline of $(l)The Lost Cities$().$(br2)$(l)Act VI — Graves of the Architects:$() The Lost Cities was the FIRST Overworld, abandoned when the Seals were forged. Its architects fled across Moon, Mars, Venus, Mercury, and Glacio. On frozen Glacio, the Starforge Warden holds their final key."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Acts VII - VIII: The Finale",
+      "text": "$(l)Act VII — Choir of Dying Stars:$() Eternal Starlight and the DivineRPG realms split into warring factions — half plead to rebuild the Seals, half beg to erase the fracture forever.$(br2)$(l)Act VIII — The Throne of Seals:$() Beyond AoA3 waits the final dimension — $(l)The Throne of Seals$() (/story final). Face $(l)Malakor, Architect of the Fracture$(), across 3 brutal phases to reforge the Crown of Realms."
+    }
+  ]
+}

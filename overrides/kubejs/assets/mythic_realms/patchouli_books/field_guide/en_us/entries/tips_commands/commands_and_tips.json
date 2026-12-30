@@ -1,0 +1,23 @@
+{
+  "name": "Commands & Lag Fixes",
+  "icon": "minecraft:command_block",
+  "category": "mythic_realms:tips_commands",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Story Commands",
+      "text": "$(li)$(l)/story status$() — Show all 7 Seals & Final Boss status.$(li)$(l)/story next$() — List your exact remaining realms & bosses.$(li)$(l)/story summon <key>$() — Summon any custom boss inside its realm (swarm, amber, reef, tide, hollow, void, ashen, sniper, ruin, lunar, mars, venus, mercury, starforge, malakor).$(li)$(l)/story final$() — Enter the Final Boss dimension after breaking Seal VII.$(li)$(l)/story guide$() — Re-give this Field Guide if lost.$(li)$(l)/story unlock seal_1$() .. $(l)seal_7$() — Op override.$(li)$(l)/story gate off$() / $(l)on$() — Toggle hard locks."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Smooth FPS & Zero Lag",
+      "text": "On your survival world, pre-generate chunks around spawn to eliminate exploration stutter:$(br2)$(l)/chunky radius 2000$()$(br)$(l)/chunky start$()$(br2)Recommended RAM: $(l)10-12 GB$() (minimum 8 GB).$(br2)Use $(l)only 1.21.1$() resource packs and shaders. Never install OptiFine or Embeddium — this pack uses official Sodium."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Quick Troubleshooting",
+      "text": "$(li)Script health check: run $(l)/kubejs errors$().$(li)Boss tracking: open $(l)Boss Checklist$() or run $(l)/story status$().$(li)Stuck inside a sealed realm? You are returned safely to Overworld spawn automatically.$(li)Structures look too dense or rare? Run $(l)/dumpstructuresets$() to tweak $(l)config/sparsestructures.json5$()."
+    }
+  ]
+}

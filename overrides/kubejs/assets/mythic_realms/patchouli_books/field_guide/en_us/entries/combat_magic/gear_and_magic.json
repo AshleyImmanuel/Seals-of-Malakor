@@ -1,0 +1,28 @@
+{
+  "name": "Weapons, Armor & Magic",
+  "icon": "minecraft:enchanted_book",
+  "category": "mythic_realms:combat_magic",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Combat & Weapons",
+      "text": "$(li)$(l)Better Combat:$() Directional swings, combos, and dual-wielding replace spam-clicking.$(li)$(l)Simply Swords:$() Craftable & lootable unique weapon classes with special abilities.$(li)$(l)Epic Knights:$() Heavy medieval shields, polearms, and armor sets.$(li)$(l)Artifacts, Relics & Curios:$() Equip trinkets in the Curios button next to your character."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Magic & Apotheosis",
+      "text": "$(li)$(l)Iron's Spells 'n Spellbooks:$() RPG spells, staves, and Cataclysm/Twilight crossovers.$(li)$(l)Ars Nouveau:$() Custom spell glyphs, rituals, and familiars.$(li)$(l)Occultism:$() Spirit summoning rituals and magical storage.$(li)$(l)Apotheosis:$() Sockets gems, reforges affixes, and upgrades enchanting."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Cults, Demons & Dark Arts",
+      "text": "$(li)$(l)Goety (+ Cataclysm addon):$() Necromancy, dark rituals, undead minions, and Apostle/Vizier bosses.$(li)$(l)Cult of Azazel:$() Demon-worship altars, summoning circles, blood sacrifices, and demon bosses.$(li)$(l)Sons of Sins:$() Seven Deadly Sins demon bosses and cursed weapons.$(li)$(l)Malum, EvilCraft & Forbidden and Arcanus:$() Soul/blood altars, vengeance spirits, and Hephaestus Forge relics.$(li)$(l)The Graveyard:$() Haunted crypts and the Corrupted Champion boss."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Dragons (Safe Mode)",
+      "text": "$(l)IceAndFire Community Edition$() adds Fire, Ice, and Lightning dragons.$(br2)$(a)Dragon block griefing is disabled$() in config so dragons cannot burn down or smash your base.$(br2)Roosts spawn at least 800 blocks away from world spawn so your starter area stays safe."
+    }
+  ]
+}
