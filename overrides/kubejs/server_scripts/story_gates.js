@@ -498,7 +498,7 @@ function checkSealCompletions(player) {
 }
 
 function giveFieldGuide(player) {
-  player.server.runCommandSilent('give ' + player.username + ' patchouli:guide_book[patchouli:book="mythic_realms:field_guide"] 1')
+  player.server.runCommandSilent('give ' + player.username + ' patchouli:guide_book[patchouli:book="patchouli:field_guide"] 1')
 }
 
 function findGuardianByTags(entityTags) {

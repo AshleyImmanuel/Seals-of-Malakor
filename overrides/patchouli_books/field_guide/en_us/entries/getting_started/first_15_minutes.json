@@ -1,7 +1,7 @@
 {
   "name": "First 15 Minutes",
   "icon": "minecraft:wooden_pickaxe",
-  "category": "mythic_realms:getting_started",
+  "category": "patchouli:getting_started",
   "sortnum": 0,
   "pages": [
     {

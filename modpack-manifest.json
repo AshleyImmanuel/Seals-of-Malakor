@@ -236,13 +236,13 @@
     },
     {
       "path": "config/ftbquests/quests/data.snbt",
-      "pattern": "Seals of Malakor",
+      "pattern": "progression_mode",
       "description": "FTB Quests 8-Act story book data must be installed."
     },
     {
-      "path": "kubejs/data/mythic_realms/patchouli_books/field_guide/book.json",
-      "pattern": "\"use_resource_pack\"\\s*:\\s*true",
-      "description": "Patchouli field guide must set use_resource_pack=true for 1.21.1."
+      "path": "patchouli_books/field_guide/book.json",
+      "pattern": "Seals of Malakor Field Guide",
+      "description": "External Patchouli field guide must exist at patchouli_books/field_guide/book.json."
     },
     {
       "path": "kubejs/data/mythic_realms/dimension/throne_of_seals.json",

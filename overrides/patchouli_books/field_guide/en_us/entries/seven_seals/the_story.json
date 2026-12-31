@@ -1,7 +1,7 @@
 {
   "name": "Chronicle of the Seven Seals",
   "icon": "minecraft:written_book",
-  "category": "mythic_realms:seven_seals",
+  "category": "patchouli:seven_seals",
   "sortnum": -1,
   "pages": [
     {

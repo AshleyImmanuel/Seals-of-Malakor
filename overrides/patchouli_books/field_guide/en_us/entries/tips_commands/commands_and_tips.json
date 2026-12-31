@@ -1,7 +1,7 @@
 {
   "name": "Commands & Lag Fixes",
   "icon": "minecraft:command_block",
-  "category": "mythic_realms:tips_commands",
+  "category": "patchouli:tips_commands",
   "sortnum": 0,
   "pages": [
     {
