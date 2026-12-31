@@ -4,5 +4,9 @@
 			id: "1000000000000001"
 			title: "The Seven Seals Campaign"
 		}
+		{
+			id: "2000000000000001"
+			title: "Side Quests & Bounties"
+		}
 	]
 }

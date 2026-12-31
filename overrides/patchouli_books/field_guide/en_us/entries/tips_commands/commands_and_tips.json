@@ -7,7 +7,12 @@
     {
       "type": "patchouli:text",
       "title": "Story Commands",
-      "text": "$(li)$(l)/story status$() — Show all 7 Seals & Final Boss status.$(li)$(l)/story next$() — List your exact remaining realms & bosses.$(li)$(l)/story summon <key>$() — Summon any custom boss inside its realm (swarm, amber, reef, tide, hollow, void, ashen, sniper, ruin, lunar, mars, venus, mercury, starforge, malakor).$(li)$(l)/story final$() — Enter the Final Boss dimension after breaking Seal VII.$(li)$(l)/story guide$() — Re-give this Field Guide if lost.$(li)$(l)/story unlock seal_1$() .. $(l)seal_7$() — Op override.$(li)$(l)/story gate off$() / $(l)on$() — Toggle hard locks."
+      "text": "$(li)$(l)/story npc$() — Summon Alden, Keeper of the Seals, beside you for Act-aware guidance.$(li)$(l)/story status$() — Show all 7 Seals & Final Boss status.$(li)$(l)/story next$() — List your exact remaining realms & bosses.$(li)$(l)/story summon <key>$() — Summon any custom boss inside its realm (swarm, amber, reef, tide, hollow, void, ashen, sniper, ruin, lunar, mars, venus, mercury, starforge, malakor).$(li)$(l)/story final$() — Enter the Final Boss dimension after breaking Seal VII.$(li)$(l)/story guide$() — Re-give this Field Guide if lost.$(li)$(l)/story unlock seal_1$() .. $(l)seal_7$() — Op override.$(li)$(l)/story gate off$() / $(l)on$() — Toggle hard locks."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Guide NPC, Side Quests & Bounties",
+      "text": "New worlds spawn $(l)Alden, Keeper of the Seals$() near you. Right-click him anytime for your current Act objectives, next portal, and side-quest tips. In existing worlds, run $(l)/story npc$().$(br2)Open $(l)FTB Quests$() (book icon in top-left of inventory) for both $(l)The Seven Seals Campaign$() and $(l)Side Quests & Bounties$() (Guild contracts, Cult Trials, and Explorer's Guild).$(br2)Find a $(l)Bounty Board$() in any village (from Bountiful) to take regenerating timed bounties for gear, emeralds, and relics."
     },
     {
       "type": "patchouli:text",

@@ -114,7 +114,9 @@
       { "slug": "kubejs", "category": "story", "note": "Enforces 8-Act hard dimension gates via overrides/kubejs/server_scripts/story_gates.js" },
       { "slug": "boss-checklist", "category": "story", "note": "In-game tracker for defeated and remaining bosses" },
       { "slug": "gateways-to-eternity", "category": "story", "note": "Wave-based combat gateway trials across realms (by Apotheosis author)" },
-      { "slug": "patchouli", "category": "story", "note": "Powers the custom Mythic Realms Field Guide tutorial book given on first spawn" }
+      { "slug": "bountiful", "category": "story", "note": "Village Bounty Boards with timed regenerating monster, resource, and relic bounties" },
+      { "slug": "kambrik", "category": "library", "note": "Required runtime library for Bountiful" },
+      { "slug": "patchouli", "category": "story", "note": "Powers the custom Seals of Malakor Field Guide tutorial book given on first spawn" }
     ],
     "curseforgeManual": [
       {

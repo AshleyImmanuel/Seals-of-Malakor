@@ -1,0 +1,128 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "side_03_explorer_life"
+	group: "2000000000000001"
+	icon: {
+		id: "minecraft:compass"
+	}
+	id: "2300000000000001"
+	order_index: 2
+	quests: [
+		{
+			description: [
+				"Not every legend is a boss fight. Survey the newest caves, lost ecosystems, wildlife, and gear upgrades across the Overworld."
+			]
+			id: "2300000000000010"
+			shape: "gear"
+			size: 1.4d
+			subtitle: "Explorer's Guild"
+			tasks: [{
+				id: "2300000000000011"
+				title: "Join the Explorer's Guild"
+				type: "checkmark"
+			}]
+			title: "World Survey"
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2300000000000010"]
+			description: [
+				"Locate the backported 2025/2026 biomes added by MineUpdate:"
+				"Sulfur Caves, Ice Caves (Deep Freeze), Dappled Forest, and Pale Garden."
+			]
+			id: "2300000000000020"
+			rewards: [{
+				count: 4
+				id: "2300000000000021"
+				item: {
+					count: 1
+					id: "minecraft:diamond"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2300000000000022"
+				title: "Visit Sulfur Caves, Ice Caves & Pale Garden"
+				type: "checkmark"
+			}]
+			title: "New World Wonders"
+			x: -1.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2300000000000010"]
+			description: [
+				"Track down Alex's Caves subterranean ecosystems — especially the dinosaur-filled Primordial Caves."
+			]
+			id: "2300000000000030"
+			rewards: [{
+				id: "2300000000000031"
+				type: "xp"
+				xp: 500
+			}]
+			tasks: [{
+				id: "2300000000000032"
+				title: "Enter an Alex's Caves Ecosystem"
+				type: "checkmark"
+			}]
+			title: "Hollow Depths"
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2300000000000010"]
+			description: [
+				"Craft a Sophisticated Backpack, activate 3 Waystones, and try a unique blade from Simply Swords or Simply More."
+			]
+			id: "2300000000000040"
+			rewards: [{
+				count: 2
+				id: "2300000000000041"
+				item: {
+					count: 1
+					id: "minecraft:golden_apple"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2300000000000042"
+				title: "Gear Up for the Seals"
+				type: "checkmark"
+			}]
+			title: "Adventurer's Kit"
+			x: -1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"2300000000000020"
+				"2300000000000030"
+				"2300000000000040"
+			]
+			description: [
+				"Begin mastering Iron's Spells 'n Spellbooks or Ars Nouveau to round out your build."
+			]
+			id: "2300000000000050"
+			rewards: [{
+				id: "2300000000000051"
+				item: {
+					count: 1
+					id: "minecraft:enchanted_golden_apple"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "2300000000000052"
+				title: "Cast Your First Modded Spell"
+				type: "checkmark"
+			}]
+			title: "Arcane Awakening"
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+	title: "Side Story: Explorer's Guild"
+}

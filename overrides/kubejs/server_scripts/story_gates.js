@@ -501,6 +501,62 @@ function giveFieldGuide(player) {
   player.server.runCommandSilent('give ' + player.username + ' patchouli:guide_book[patchouli:book="patchouli:field_guide"] 1')
 }
 
+function spawnAlden(player) {
+  const dimId = String(player.level.dimension)
+  const sx = Math.floor(player.x) + 3
+  const sy = Math.floor(player.y)
+  const sz = Math.floor(player.z)
+  const nbt = '{CustomName:\'{"text":"Alden, Keeper of the Seals","color":"gold","bold":true}\',CustomNameVisible:1b,Invulnerable:1b,NoAI:1b,Silent:1b,Glowing:1b,PersistenceRequired:1b,Tags:["seals_npc_alden"],VillagerData:{level:5,profession:"minecraft:cleric",type:"minecraft:plains"}}'
+  player.server.runCommandSilent(`execute in ${dimId} run summon minecraft:villager ${sx} ${sy} ${sz} ${nbt}`)
+}
+
+function getAldenDialogue(player) {
+  for (const act of ACTS) {
+    if (!isActComplete(player, act)) {
+      const missing = getMissingForAct(player, act)
+      return {
+        header: `§6[Alden, Keeper of the Seals] §eCurrent Objective: ${act.title}`,
+        line1: `§f"Malakor's Seals still hold. Focus on these next:"`,
+        line2: `§7 - §f${missing.slice(0, 3).join(' §7| §f')}`,
+        line3: `§7Want side quests & coin? Open the §bFTB Quests §7book (top-left of inventory) or visit a §eVillage Bounty Board§7.`
+      }
+    }
+  }
+  const kills = getStorySet(player, 'story_kills')
+  if (!kills.malakor_final) {
+    return {
+      header: '§6[Alden, Keeper of the Seals] §5The Final Gate Opens!',
+      line1: '§f"Every Seal is shattered. Run §b/story final §fto face Malakor in the Throne of Seals."',
+      line2: '§7Bring your strongest weapons, Totems, and God Apples.',
+      line3: '§7May every realm stand with you.'
+    }
+  }
+  return {
+    header: '§6[Alden, Keeper of the Seals] §aLegend of the Realms!',
+    line1: '§f"You broke Malakor and reforged the Crown. Thank you, traveler."',
+    line2: '§7Explore Side Quests, Cult Trials, and village Bounties at your leisure.',
+    line3: '§7Every sky belongs to you now.'
+  }
+}
+
+// Right-click Alden for Act-aware RPG guidance (cancels vanilla villager trade screen)
+ItemEvents.entityInteracted(event => {
+  const { player, target } = event
+  if (!target || String(target.type) !== 'minecraft:villager') return
+  const tags = getEntityTags(target)
+  if (!tags.includes('seals_npc_alden')) return
+  if (event.hand && String(event.hand) !== 'MAIN_HAND') {
+    event.cancel()
+    return
+  }
+  const dlg = getAldenDialogue(player)
+  player.tell(dlg.header)
+  player.tell(dlg.line1)
+  player.tell(dlg.line2)
+  player.tell(dlg.line3)
+  event.cancel()
+})
+
 function findGuardianByTags(entityTags) {
   for (const shortKey of Object.keys(CUSTOM_GUARDIANS)) {
     const g = CUSTOM_GUARDIANS[shortKey]
@@ -555,15 +611,19 @@ function updateMalakorPhases(player) {
   }
 }
 
-// First-time player onboarding
+// First-time player onboarding: Field Guide + Alden NPC + opening story
 PlayerEvents.loggedIn(event => {
   const player = event.player
   if (!player.persistentData.getBoolean('mythic_received_guide')) {
     player.persistentData.putBoolean('mythic_received_guide', true)
     giveFieldGuide(player)
+    if (!player.server.persistentData.getBoolean('seals_alden_spawned')) {
+      player.server.persistentData.putBoolean('seals_alden_spawned', true)
+      spawnAlden(player)
+    }
     player.tell('§6=== Seals of Malakor: The Seven Seals ===')
-    player.tell('§7Malakor shattered the Crown of Realms. Every world guards a Seal and its bosses.')
-    player.tell('§fCheck your inventory for the §bField Guide§f, or run §b/story next§f.')
+    player.tell('§eAlden, Keeper of the Seals§f awaits nearby — §bright-click him§f to begin your story!')
+    player.tell('§fCheck your inventory for the §bField Guide§f, open §bFTB Quests§f (top-left book icon) for Main + Side Quests & Bounties, or run §b/story next§f.')
   }
 })
 
@@ -670,6 +730,12 @@ ServerEvents.commandRegistry(event => {
         const player = ctx.source.playerOrException
         giveFieldGuide(player)
         player.tell('§aDelivered the Seals of Malakor Field Guide.')
+        return 1
+      }))
+      .then(Commands.literal('npc').executes(ctx => {
+        const player = ctx.source.playerOrException
+        spawnAlden(player)
+        player.tell('§aSummoned Alden, Keeper of the Seals nearby. Right-click him for guidance!')
         return 1
       }))
       .then(Commands.literal('status').executes(ctx => {

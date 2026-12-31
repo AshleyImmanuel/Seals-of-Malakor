@@ -1,0 +1,245 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "side_01_bounties"
+	group: "2000000000000001"
+	icon: {
+		id: "minecraft:paper"
+	}
+	id: "2100000000000001"
+	order_index: 0
+	quests: [
+		{
+			description: [
+				"Talk to Alden at spawn anytime for guidance, or visit any village Bounty Board (Bountiful) for timed regenerating contracts."
+				"These Guild Contracts pay handsomely while you prepare for the Seven Seals."
+			]
+			id: "2100000000000010"
+			rewards: [{
+				count: 12
+				id: "2100000000000011"
+				item: {
+					count: 1
+					id: "minecraft:cooked_beef"
+				}
+				type: "item"
+			}]
+			shape: "gear"
+			size: 1.4d
+			subtitle: "Guild Notice"
+			tasks: [{
+				id: "2100000000000012"
+				title: "Speak with Alden or check a Bounty Board"
+				type: "checkmark"
+			}]
+			title: "Hunter's Contract Board"
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2100000000000010"]
+			description: [
+				"Clear out the undead roaming near settlements."
+				"Bounty Reward: 16 Iron Ingots + 250 XP."
+			]
+			id: "2100000000000020"
+			rewards: [
+				{
+					count: 16
+					id: "2100000000000021"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "2100000000000022"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "2100000000000023"
+				type: "kill"
+				value: 25L
+			}]
+			title: "Bounty: Undead Sweep"
+			x: -1.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2100000000000010"]
+			description: [
+				"Thin out the skeletal archers lurking in caves."
+				"Bounty Reward: 4 Golden Apples + 300 XP."
+			]
+			id: "2100000000000030"
+			rewards: [
+				{
+					count: 4
+					id: "2100000000000031"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "2100000000000032"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				entity: "minecraft:skeleton"
+				id: "2100000000000033"
+				type: "kill"
+				value: 25L
+			}]
+			title: "Bounty: Bone Collectors"
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2100000000000010"]
+			description: [
+				"Hunt Creepers before they wreck camp."
+				"Bounty Reward: 6 Diamonds + 350 XP."
+			]
+			id: "2100000000000040"
+			rewards: [
+				{
+					count: 6
+					id: "2100000000000041"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "2100000000000042"
+					type: "xp"
+					xp: 350
+				}
+			]
+			tasks: [{
+				entity: "minecraft:creeper"
+				id: "2100000000000043"
+				type: "kill"
+				value: 15L
+			}]
+			title: "Bounty: Blast Control"
+			x: -1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2100000000000020"]
+			description: [
+				"Raid Pillager Outposts and stop their patrols."
+				"Bounty Reward: 1 Totem of Undying + 500 XP."
+			]
+			id: "2100000000000050"
+			rewards: [
+				{
+					id: "2100000000000051"
+					item: {
+						count: 1
+						id: "minecraft:totem_of_undying"
+					}
+					type: "item"
+				}
+				{
+					id: "2100000000000052"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [{
+				entity: "minecraft:pillager"
+				id: "2100000000000053"
+				type: "kill"
+				value: 20L
+			}]
+			title: "Bounty: Raider Purge"
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2100000000000030"]
+			description: [
+				"Defeat Blazes and Wither Skeletons inside Nether Fortresses."
+				"Bounty Reward: 2 Enchanted Golden Apples + 700 XP."
+			]
+			id: "2100000000000060"
+			rewards: [
+				{
+					count: 2
+					id: "2100000000000061"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "2100000000000062"
+					type: "xp"
+					xp: 700
+				}
+			]
+			tasks: [
+				{
+					entity: "minecraft:blaze"
+					id: "2100000000000063"
+					type: "kill"
+					value: 15L
+				}
+				{
+					entity: "minecraft:wither_skeleton"
+					id: "2100000000000064"
+					type: "kill"
+					value: 15L
+				}
+			]
+			title: "Bounty: Fortress Reckoning"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2100000000000040"]
+			description: [
+				"Slay Endermen across dimensions for pearls and rift energy."
+				"Bounty Reward: 1 Netherite Upgrade Template + 600 XP."
+			]
+			id: "2100000000000070"
+			rewards: [
+				{
+					id: "2100000000000071"
+					item: {
+						count: 1
+						id: "minecraft:netherite_upgrade_smithing_template"
+					}
+					type: "item"
+				}
+				{
+					id: "2100000000000072"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [{
+				entity: "minecraft:enderman"
+				id: "2100000000000073"
+				type: "kill"
+				value: 20L
+			}]
+			title: "Bounty: Rift Stalkers"
+			x: 1.5d
+			y: 1.5d
+		}
+	]
+	title: "Bounties: Guild Contracts"
+}

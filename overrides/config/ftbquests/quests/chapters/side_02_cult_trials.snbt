@@ -1,0 +1,147 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "diamond"
+	filename: "side_02_cult_trials"
+	group: "2000000000000001"
+	icon: {
+		id: "minecraft:wither_skeleton_skull"
+	}
+	id: "2200000000000001"
+	order_index: 1
+	quests: [
+		{
+			description: [
+				"Alden warns: 'Forbidden cults grew bold after Malakor broke the Crown. Master their rituals before they turn against you — or burn their altars down.'"
+			]
+			id: "2200000000000010"
+			shape: "gear"
+			size: 1.4d
+			subtitle: "Dark Side Story"
+			tasks: [{
+				id: "2200000000000011"
+				title: "Begin the Cult Trials"
+				type: "checkmark"
+			}]
+			title: "Echoes of the Cults"
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2200000000000010"]
+			description: [
+				"Build a Goety Dark Altar, craft a Totem of Roots, and summon your first undead servant."
+				"Later, challenge the Vizier and Apostle bosses (plus Goety Cataclysm rituals)."
+			]
+			id: "2200000000000020"
+			rewards: [{
+				count: 2
+				id: "2200000000000021"
+				item: {
+					count: 1
+					id: "minecraft:golden_apple"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2200000000000022"
+				title: "Master Goety Dark Rituals"
+				type: "checkmark"
+			}]
+			title: "Goety: The Dark Arts"
+			x: -1.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2200000000000010"]
+			description: [
+				"Discover Cult of Azazel altars and summon a demon boss through its summoning circle."
+				"Check JEI for ritual catalysts."
+			]
+			id: "2200000000000030"
+			rewards: [{
+				id: "2200000000000031"
+				item: {
+					count: 1
+					id: "minecraft:totem_of_undying"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2200000000000032"
+				title: "Perform a Cult of Azazel Summoning"
+				type: "checkmark"
+			}]
+			title: "Cult of Azazel"
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2200000000000010"]
+			description: [
+				"Hunt the Seven Deadly Sins bosses from Sons of Sins and forge cursed gear."
+			]
+			id: "2200000000000040"
+			rewards: [{
+				id: "2200000000000041"
+				type: "xp"
+				xp: 600
+			}]
+			tasks: [{
+				id: "2200000000000042"
+				title: "Slay a Son of Sins Boss"
+				type: "checkmark"
+			}]
+			title: "Sons of Sins"
+			x: -1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2200000000000020"]
+			description: [
+				"Explore Malum spirit alchemy, EvilCraft blood magic, Occultism spirit summoning, and Forbidden & Arcanus' Hephaestus Forge."
+			]
+			id: "2200000000000050"
+			rewards: [{
+				count: 2
+				id: "2200000000000051"
+				item: {
+					count: 1
+					id: "minecraft:enchanted_golden_apple"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2200000000000052"
+				title: "Complete a Soul, Blood, or Spirit Ritual"
+				type: "checkmark"
+			}]
+			title: "Forbidden Trinity"
+			x: 1.5d
+			y: -0.75d
+		}
+		{
+			dependencies: ["2200000000000040"]
+			description: [
+				"Raid a haunted crypt from The Graveyard and defeat the Corrupted Champion."
+			]
+			id: "2200000000000060"
+			rewards: [{
+				id: "2200000000000061"
+				item: {
+					count: 1
+					id: "minecraft:nether_star"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2200000000000062"
+				title: "Defeat the Corrupted Champion"
+				type: "checkmark"
+			}]
+			title: "The Graveyard: Lich's Crypt"
+			x: 1.5d
+			y: 0.75d
+		}
+	]
+	title: "Side Story: Cults & Demons"
+}
