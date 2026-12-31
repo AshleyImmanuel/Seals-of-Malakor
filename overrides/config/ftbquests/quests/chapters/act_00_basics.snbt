@@ -1,0 +1,227 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "act_00_basics"
+	group: "1000000000000001"
+	icon: {
+		id: "minecraft:wooden_pickaxe"
+	}
+	id: "1050000000000001"
+	order_index: 0
+	quests: [
+		{
+			description: [
+				"Welcome to Seals of Malakor! Take it slow — this modpack starts just like classic Minecraft and unlocks bigger systems step by step."
+				"1. Right-click Alden, Keeper of the Seals (beside spawn, or run /story npc)."
+				"2. Open your Seals of Malakor Field Guide in your hotbar."
+				"3. Punch wood and craft basic tools before exploring dungeons."
+			]
+			id: "1050000000000010"
+			rewards: [{
+				count: 16
+				id: "1050000000000011"
+				item: {
+					count: 1
+					id: "minecraft:bread"
+				}
+				type: "item"
+			}]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Start Here"
+			tasks: [{
+				id: "1050000000000012"
+				title: "Speak with Alden & read the Field Guide"
+				type: "checkmark"
+			}]
+			title: "Act 0: First Steps"
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1050000000000010"]
+			description: [
+				"Craft a Crafting Table, Wooden Pickaxe, and gather Cobblestone for Stone tools."
+				"Tip: Hold C to zoom (Just Zoom) and press R/U in JEI to check any recipe."
+			]
+			id: "1050000000000020"
+			rewards: [{
+				count: 16
+				id: "1050000000000021"
+				item: {
+					count: 1
+					id: "minecraft:torch"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 16L
+				id: "1050000000000022"
+				item: {
+					count: 1
+					id: "minecraft:cobblestone"
+				}
+				type: "item"
+			}]
+			title: "Stone Age Basics"
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1050000000000020"]
+			description: [
+				"Smelt Iron Ingots and craft a Shield — shields save lives against Mutant Monsters and dungeons."
+				"This milestone unlocks Guild Bounties and the Explorer's Guild side chapters!"
+			]
+			id: "1050000000000030"
+			rewards: [
+				{
+					id: "1050000000000031"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:backpack"
+					}
+					type: "item"
+				}
+				{
+					id: "1050000000000032"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			size: 1.2d
+			subtitle: "Unlocks Bounties & Explorer's Guild"
+			tasks: [{
+				count: 8L
+				id: "1050000000000033"
+				item: {
+					count: 1
+					id: "minecraft:iron_ingot"
+				}
+				type: "item"
+			}]
+			title: "Camp Ready & Backpack"
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1050000000000030"]
+			description: [
+				"Activate your first Waystone (found in villages or crafted with Warp Stone) to fast-travel across the world."
+				"Tip: Shift+Right-Click chests with empty hands (Carry On) to move them without spilling loot!"
+			]
+			id: "1050000000000040"
+			rewards: [{
+				count: 4
+				id: "1050000000000041"
+				item: {
+					count: 1
+					id: "minecraft:golden_carrot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1050000000000042"
+				title: "Activate a Waystone or craft a Sleeping Bag (Comforts)"
+				type: "checkmark"
+			}]
+			title: "Travel & Camp Comforts"
+			x: 1.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1050000000000030"]
+			description: [
+				"Try a Farmer's Delight Cooking Pot or Campfire meal for regeneration buffs, and craft a Nature's Compass or Explorer's Compass to locate biomes/dungeons."
+			]
+			id: "1050000000000050"
+			rewards: [{
+				count: 2
+				id: "1050000000000051"
+				item: {
+					count: 1
+					id: "minecraft:emerald"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1050000000000052"
+				title: "Cook a meal or check a Village Bounty Board"
+				type: "checkmark"
+			}]
+			title: "Food, Ships & Compasses"
+			x: 1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1050000000000030"]
+			description: [
+				"Mine Diamonds and craft stronger gear. Try directional swings from Better Combat (dual-wielding works too!)."
+				"Search for Simply Swords weapons in dungeon chests or craft a starter Iron/Diamond blade."
+			]
+			id: "1050000000000060"
+			rewards: [{
+				count: 4
+				id: "1050000000000061"
+				item: {
+					count: 1
+					id: "minecraft:obsidian"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 5L
+				id: "1050000000000062"
+				item: {
+					count: 1
+					id: "minecraft:diamond"
+				}
+				type: "item"
+			}]
+			title: "Diamond Tier & Better Combat"
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1050000000000040"
+				"1050000000000050"
+				"1050000000000060"
+			]
+			description: [
+				"You have mastered the essentials! Now you are ready for magic, forging, unique weapons, and the first real bosses."
+				"Completing this unlocks BOTH Act I: Awakening AND the Magic & Forging side chapter (including your Ars Nouveau Worn Notebook)."
+			]
+			id: "1050000000000090"
+			rewards: [
+				{
+					count: 4
+					id: "1050000000000091"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "1050000000000092"
+					type: "xp"
+					xp: 350
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "Unlocks Act I & Magic Chapter"
+			tasks: [{
+				id: "1050000000000093"
+				title: "Ready for Act I: Awakening"
+				type: "checkmark"
+			}]
+			title: "Expanded Minecraft Ready"
+			x: 3.5d
+			y: 0.0d
+		}
+	]
+	title: "Act 0: Survival Basics"
+}

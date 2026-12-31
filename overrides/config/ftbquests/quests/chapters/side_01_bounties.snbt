@@ -10,6 +10,7 @@
 	order_index: 0
 	quests: [
 		{
+			dependencies: ["1050000000000030"]
 			description: [
 				"Talk to Alden at spawn anytime for guidance, or visit any village Bounty Board (Bountiful) for timed regenerating contracts."
 				"These Guild Contracts pay handsomely while you prepare for the Seven Seals."

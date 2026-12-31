@@ -7,7 +7,7 @@
 		id: "minecraft:echo_shard"
 	}
 	id: "1400000000000001"
-	order_index: 3
+	order_index: 4
 	quests: [
 		{
 			dependencies: ["1300000000000050"]

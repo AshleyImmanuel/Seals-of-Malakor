@@ -10,10 +10,20 @@
 	order_index: 2
 	quests: [
 		{
+			dependencies: ["1050000000000030"]
 			description: [
 				"Not every legend is a boss fight. Survey the newest caves, lost ecosystems, wildlife, and gear upgrades across the Overworld."
+				"Claim your Alex's Mobs Animal Dictionary here instead of having it clutter your hotbar at spawn!"
 			]
 			id: "2300000000000010"
+			rewards: [{
+				id: "2300000000000012"
+				item: {
+					count: 1
+					id: "alexsmobs:animal_dictionary"
+				}
+				type: "item"
+			}]
 			shape: "gear"
 			size: 1.4d
 			subtitle: "Explorer's Guild"

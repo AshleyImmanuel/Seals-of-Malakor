@@ -7,7 +7,7 @@
 		id: "minecraft:ender_eye"
 	}
 	id: "1500000000000001"
-	order_index: 4
+	order_index: 5
 	quests: [
 		{
 			dependencies: ["1400000000000050"]

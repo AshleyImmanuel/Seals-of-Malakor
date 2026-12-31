@@ -623,7 +623,8 @@ PlayerEvents.loggedIn(event => {
     }
     player.tell('§6=== Seals of Malakor: The Seven Seals ===')
     player.tell('§eAlden, Keeper of the Seals§f awaits nearby — §bright-click him§f to begin your story!')
-    player.tell('§fCheck your inventory for the §bField Guide§f, open §bFTB Quests§f (top-left book icon) for Main + Side Quests & Bounties, or run §b/story next§f.')
+    player.tell('§fStart slow in §bFTB Quests -> Act 0: Survival Basics§f (top-left book icon). Magic, Cults & Seals unlock step by step.')
+    player.tell('§7Need help? Open §fHow-To Guides: Every Mod§7 in FTB Quests or your §fField Guide§7. Shaders start §cOFF§7 (press §bK§7 to toggle).')
   }
 })
 

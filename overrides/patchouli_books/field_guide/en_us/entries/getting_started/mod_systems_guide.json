@@ -1,0 +1,28 @@
+{
+  "name": "Mod Guides, Oceans & Shaders",
+  "icon": "minecraft:compass",
+  "category": "patchouli:getting_started",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Start Slow, Unlock Step-by-Step",
+      "text": "Start in $(l)Act 0: Survival Basics$() inside FTB Quests (top-left book icon).$(br2)Extra mod books are held back on spawn so your hotbar stays clean — you earn them naturally as you unlock $(l)Explorer's Guild$() (Animal Dictionary) and $(l)Magic & Forging$() (Ars Nouveau Worn Notebook).$(br2)Need help with any mod? Check $(l)How-To Guides: Every Mod$() inside FTB Quests."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Better MC & RLCraft Additions",
+      "text": "$(li)$(l)Nature's & Explorer's Compass$(): Locate biomes (Sulfur/Primordial Caves) and dungeons.$(li)$(l)Comforts$(): Sleeping Bags skip night without moving spawn.$(li)$(l)Carry On$(): Shift+Right-click chests or small mobs to carry them.$(li)$(l)Aquamirae & Small Ships$(): Sail oceans for sunken ice ships & Captain Cornelia.$(li)$(l)Battle Towers & Mutant Monsters$(): Climb towers for loot and watch for Mutant mini-bosses."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Low-End Shaders (OFF by default)",
+      "text": "Shaders start $(l)OFF$() so low-end PCs stay fast and cool. Toggle anytime with $(l)K$() or $(l)Video Settings -> Shader Packs$():$(br2)$(li)$(l)MakeUp - Ultra Fast$(): Best low-end pick (use Shadowless or Low profile).$(li)$(l)Mellow$(): Warm vanilla+ look, minimal GPU load.$(li)$(l)Miniature Shader$(): Featherweight backup for weak laptops.$(li)$(l)Complementary Reimagined$(): Optional for stronger PCs (Potato/Very Low preset)."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Hosting 5-10 Friends (Low Heat)",
+      "text": "Run the included $(l)server/start-server.bat$() as a separate headless server instead of Open-to-LAN so your client uses less CPU/RAM.$(br2)Pre-generate chunks once before friends join:$(br)$(l)/chunky radius 1500$()$(br)$(l)/chunky start$()$(br2)Client FPS is capped at $(l)60$() by default to prevent laptop overheating."
+    }
+  ]
+}

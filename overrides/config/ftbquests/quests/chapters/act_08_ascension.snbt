@@ -7,7 +7,7 @@
 		id: "minecraft:nether_star"
 	}
 	id: "1800000000000001"
-	order_index: 7
+	order_index: 8
 	quests: [
 		{
 			dependencies: ["1700000000000040"]

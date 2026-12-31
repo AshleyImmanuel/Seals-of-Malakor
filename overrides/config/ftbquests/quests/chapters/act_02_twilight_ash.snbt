@@ -7,7 +7,7 @@
 		id: "minecraft:blaze_rod"
 	}
 	id: "1200000000000001"
-	order_index: 1
+	order_index: 2
 	quests: [
 		{
 			dependencies: ["1100000000000050"]

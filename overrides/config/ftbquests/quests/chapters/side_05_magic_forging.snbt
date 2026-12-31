@@ -1,0 +1,140 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "diamond"
+	filename: "side_05_magic_forging"
+	group: "2000000000000001"
+	icon: {
+		id: "ars_nouveau:worn_notebook"
+	}
+	id: "2500000000000001"
+	order_index: 4
+	quests: [
+		{
+			dependencies: ["1050000000000090"]
+			description: [
+				"Unlocked after Act 0! Claim your Ars Nouveau Worn Notebook here instead of having it clutter your hotbar on minute 1."
+				"Start with ONE magic path (Iron's Spells OR Ars Nouveau) so you stay focused."
+			]
+			id: "2500000000000010"
+			rewards: [{
+				id: "2500000000000011"
+				item: {
+					count: 1
+					id: "ars_nouveau:worn_notebook"
+				}
+				type: "item"
+			}]
+			shape: "gear"
+			size: 1.4d
+			subtitle: "Unlocks after Act 0"
+			tasks: [{
+				id: "2500000000000012"
+				title: "Claim Your Magic Notebook"
+				type: "checkmark"
+			}]
+			title: "Path of Magic & Steel"
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2500000000000010"]
+			description: [
+				"Loot or craft a Copper/Iron Spell Book from Iron's Spells 'n Spellbooks."
+				"Slot a scroll using an Inscription Table, then press the cast key (check Controls -> Iron's Spells)."
+			]
+			id: "2500000000000020"
+			rewards: [{
+				id: "2500000000000021"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "2500000000000022"
+				title: "Cast your first Iron's Spell"
+				type: "checkmark"
+			}]
+			title: "Iron's Spells: First Cast"
+			x: -1.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2500000000000010"]
+			description: [
+				"Read the Worn Notebook and craft a Novice Spell Book + Imbuement Chamber."
+				"Combine a Form (Projectile/Self) with an Effect (Break/Harm/Heal) to invent custom spells!"
+			]
+			id: "2500000000000030"
+			rewards: [{
+				count: 2
+				id: "2500000000000031"
+				item: {
+					count: 1
+					id: "minecraft:lapis_block"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2500000000000032"
+				title: "Craft a Novice Spell Book (Ars Nouveau)"
+				type: "checkmark"
+			}]
+			title: "Ars Nouveau: First Glyph"
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2500000000000010"]
+			description: [
+				"Place a Salvaging Table & Reforging Table (Apotheosis) to turn unwanted rarity drops into materials and roll stronger affixes on your favorite armor/blade."
+			]
+			id: "2500000000000040"
+			rewards: [{
+				count: 4
+				id: "2500000000000041"
+				item: {
+					count: 1
+					id: "minecraft:diamond"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2500000000000042"
+				title: "Reforge or socket a Gem (Apotheosis)"
+				type: "checkmark"
+			}]
+			title: "Apotheosis: Forging"
+			x: -1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"2500000000000020"
+				"2500000000000030"
+				"2500000000000040"
+			]
+			description: [
+				"Equip an Artifact or Relic inside your Curios slots (small icon next to your character model in inventory) and pair it with a Simply Swords or Simply More weapon."
+			]
+			id: "2500000000000050"
+			rewards: [{
+				count: 2
+				id: "2500000000000051"
+				item: {
+					count: 1
+					id: "minecraft:enchanted_golden_apple"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "2500000000000052"
+				title: "Equip a Relic & Unique Weapon"
+				type: "checkmark"
+			}]
+			title: "Champion Loadout"
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+	title: "Side Story: Magic & Forging"
+}

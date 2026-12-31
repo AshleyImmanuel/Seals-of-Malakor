@@ -7,7 +7,7 @@
 		id: "minecraft:amethyst_shard"
 	}
 	id: "1700000000000001"
-	order_index: 6
+	order_index: 7
 	quests: [
 		{
 			dependencies: ["1600000000000040"]

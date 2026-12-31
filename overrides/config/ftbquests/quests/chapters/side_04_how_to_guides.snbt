@@ -1,0 +1,137 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "side_04_how_to_guides"
+	group: "2000000000000001"
+	icon: {
+		id: "minecraft:writable_book"
+	}
+	id: "2400000000000001"
+	order_index: 1
+	quests: [
+		{
+			description: [
+				"Every major mod explained in plain English — read these anytime you feel lost."
+				"No rush. Pick up one system at a time!"
+			]
+			id: "2400000000000010"
+			shape: "gear"
+			size: 1.4d
+			subtitle: "Always Open"
+			tasks: [{
+				id: "2400000000000011"
+				title: "Open the How-To Guides"
+				type: "checkmark"
+			}]
+			title: "Modpack Handbook"
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2400000000000010"]
+			description: [
+				"BETTER COMBAT: Hold left-click for smooth combo swings. Dual-wield one-handed weapons for alternating strikes. Roll/dodge key is customizable in Controls."
+				"BACKPACKS: Press B (or open from inventory) to open your Sophisticated Backpack. Add pickup/feeding/magnet upgrades with Iron & Gold."
+				"WAYSTONES: Right-click any Waystone to save it. Warp between saved Waystones anytime (small XP cost across distances)."
+				"CARRY ON: Crouch + Right-click a chest or small animal with empty hands to pick it up!"
+			]
+			id: "2400000000000020"
+			tasks: [{
+				id: "2400000000000021"
+				title: "Combat, Backpacks, Waystones & Carry On"
+				type: "checkmark"
+			}]
+			title: "How To: Core QoL & Combat"
+			x: -1.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2400000000000010"]
+			description: [
+				"NATURE'S COMPASS: Right-click to pick any biome (Sulfur Caves, Ice Caves, Pale Garden, Primordial Caves) and follow the needle."
+				"EXPLORER'S COMPASS: Right-click to search dungeons, Battle Towers, villages, and boss arenas."
+				"SMALL SHIPS: Craft a Cog, Brigg, or Galley to sail across oceans with cargo space and cannons."
+				"COMFORTS: Sleeping Bags let you skip night without resetting your home spawn point!"
+			]
+			id: "2400000000000030"
+			tasks: [{
+				id: "2400000000000031"
+				title: "Compasses, Ships & Sleeping Bags"
+				type: "checkmark"
+			}]
+			title: "How To: Finding Stuff"
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2400000000000010"]
+			description: [
+				"IRON'S SPELLS 'N SPELLBOOKS: Find spellbooks & scrolls in wizard towers/chests, slot scrolls at an Inscription Table, and cast spells using mana."
+				"ARS NOUVEAU: Craft a Novice Spell Book, unlock Glyphs using Source/exp, and build custom spell combos (e.g., Projectile + Break or Heal)."
+				"Check JEI (press R on items) to see every spellbook & crafting altar."
+			]
+			id: "2400000000000040"
+			tasks: [{
+				id: "2400000000000041"
+				title: "Magic Basics (Iron's & Ars)"
+				type: "checkmark"
+			}]
+			title: "How To: Magic Schools"
+			x: -1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2400000000000020"]
+			description: [
+				"APOTHEOSIS: Loot drops with rarity tiers (Common -> Mythic). Salvage junk gear at a Salvaging Table, socket Gems at a Smithing Table, and reforge stats at a Reforging Table."
+				"RELICS & ARTIFACTS: Equip trinkets inside your Curios slots (small button on your character preview). Upgrade Relics using XP."
+				"SIMPLY SWORDS / MORE: Unique runic weapons drop in chests & bosses with special right-click abilities."
+			]
+			id: "2400000000000050"
+			tasks: [{
+				id: "2400000000000051"
+				title: "Apotheosis, Relics & Weapons"
+				type: "checkmark"
+			}]
+			title: "How To: Loot & Reforging"
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2400000000000030"]
+			description: [
+				"AQUAMIRAE (UNDERWATER): Explore frozen Ice Maze oceans for sunken ships, Abyssal creatures, and the Captain Cornelia boss (summon with Shell Horn)."
+				"BATTLE TOWERS (RLCRAFT): Climb floor by floor clearing spawners & chests — beat the Battle Tower Golem at the top!"
+				"MUTANT MONSTERS: Rare beefed-up Zombies, Skeletons, Creepers & Endermen. Use a Shield and ranged attacks; they drop unique loot."
+				"BOUNTIFUL: Every village spawns a wooden Bounty Board. Take timed quests and turn items in directly at the board."
+			]
+			id: "2400000000000060"
+			tasks: [{
+				id: "2400000000000061"
+				title: "Aquamirae, Battle Towers & Bounties"
+				type: "checkmark"
+			}]
+			title: "How To: RLCraft & Ocean Bosses"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2400000000000040"]
+			description: [
+				"GOETY: Craft a Dark Altar + Cursed Cage to conjure undead minions and fight Vizier/Apostle."
+				"CULT OF AZAZEL & SONS OF SINS: Find ritual altars, gather sacrifices, and summon demon bosses (wait until Act II+ gear!)."
+				"MALUM, EVILCRAFT & OCCULTISM: Optional dark/spirit magic paths — unlocked cleanly after Act I in the Cults & Demons chapter."
+			]
+			id: "2400000000000070"
+			tasks: [{
+				id: "2400000000000071"
+				title: "Dark Arts & Demon Summoning"
+				type: "checkmark"
+			}]
+			title: "How To: Cults & Rituals"
+			x: 1.5d
+			y: 1.5d
+		}
+	]
+	title: "How-To Guides: Every Mod"
+}

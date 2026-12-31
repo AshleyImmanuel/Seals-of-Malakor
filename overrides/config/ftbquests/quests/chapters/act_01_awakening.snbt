@@ -7,9 +7,10 @@
 		id: "minecraft:iron_sword"
 	}
 	id: "1100000000000001"
-	order_index: 0
+	order_index: 1
 	quests: [
 		{
+			dependencies: ["1050000000000090"]
 			description: [
 				"The world trembles. Sulfur Caves steam, Pale Gardens creep, and ancient beasts stir beneath the stone."
 				"A fallen Warden left one torn note: 'The Seven Seals are rotting from within. Break them cleanly, or the void consumes every realm.'"
@@ -109,7 +110,7 @@
 			]
 			description: [
 				"Seal I is shattered."
-				"The Nether (Incendium) and The Twilight Forest now open to you."
+				"The Nether (BetterNether) and The Twilight Forest now open to you."
 			]
 			id: "1100000000000050"
 			rewards: [{
