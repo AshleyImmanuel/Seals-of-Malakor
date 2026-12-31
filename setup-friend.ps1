@@ -145,10 +145,14 @@ function Get-CFFile {
     }
 }
 
-# 6. Build and install AoA3 keybind NPE Mixin fix from source
+# 6. Build and install AoA3 keybind NPE Mixin fix & Field Guide mod JAR from source
 $aoaFixBuild = Join-Path $packRoot "tools\seals_aoa_fix\build.ps1"
 if (Test-Path -LiteralPath $aoaFixBuild) {
     & $aoaFixBuild -TargetDir $dstDir
+}
+$fieldGuideBuild = Join-Path $packRoot "tools\seals_field_guide\build.ps1"
+if (Test-Path -LiteralPath $fieldGuideBuild) {
+    & $fieldGuideBuild -TargetDir $dstDir
 }
 
 # 7. Auto-configure TLauncher RAM & pre-select Seals of Malakor (only if TLauncher is closed)
