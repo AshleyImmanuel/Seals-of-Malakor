@@ -145,7 +145,13 @@ function Get-CFFile {
     }
 }
 
-# 6. Auto-configure TLauncher RAM & pre-select Seals of Malakor (only if TLauncher is closed)
+# 6. Build and install AoA3 keybind NPE Mixin fix from source
+$aoaFixBuild = Join-Path $packRoot "tools\seals_aoa_fix\build.ps1"
+if (Test-Path -LiteralPath $aoaFixBuild) {
+    & $aoaFixBuild -TargetDir $dstDir
+}
+
+# 7. Auto-configure TLauncher RAM & pre-select Seals of Malakor (only if TLauncher is closed)
 $tlRunning = Get-CimInstance Win32_Process -Filter "Name = 'java.exe' OR Name = 'javaw.exe' OR Name = 'TLauncher.exe'" -ErrorAction SilentlyContinue |
     Where-Object { $_.CommandLine -match 'tlauncher' }
 if ((Test-Path -LiteralPath $tlProps) -and -not $tlRunning) {

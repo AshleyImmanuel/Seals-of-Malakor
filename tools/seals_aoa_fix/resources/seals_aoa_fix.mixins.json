@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "dev.seals.aoafix.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "AoAKeybindsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
