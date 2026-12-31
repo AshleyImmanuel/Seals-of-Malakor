@@ -116,8 +116,36 @@
       { "slug": "gateways-to-eternity", "category": "story", "note": "Wave-based combat gateway trials across realms (by Apotheosis author)" },
       { "slug": "bountiful", "category": "story", "note": "Village Bounty Boards with timed regenerating monster, resource, and relic bounties" },
       { "slug": "kambrik", "category": "library", "note": "Required runtime library for Bountiful" },
-      { "slug": "patchouli", "category": "story", "note": "Powers the custom Seals of Malakor Field Guide tutorial book given on first spawn" }
+      { "slug": "patchouli", "category": "story", "note": "Powers the custom Seals of Malakor Field Guide tutorial book given on first spawn" },
+
+      { "slug": "aquamirae", "category": "bosses", "note": "Captain Cornelia underwater boss, sunken ice ships, deep-sea monsters and gear" },
+      { "slug": "upgrade-aquatic", "category": "mobs", "note": "Ocean biome overhaul, sea creatures, and underwater structures" },
+      { "slug": "tidal-towns", "category": "structures", "note": "Lightweight underwater ruined villages" },
+      { "slug": "mutant-monsters", "category": "bosses", "note": "RLCraft-style Mutant Zombie, Skeleton, Creeper, and Enderman mini-bosses" },
+      { "slug": "battle-towers", "category": "structures", "note": "Classic RLCraft Battle Towers with floor loot and tower boss" },
+      { "slug": "dungeons-enhanced", "category": "structures", "note": "Fantasy castles, crypts, and towers across the Overworld" },
+      { "slug": "creeper-overhaul", "category": "mobs", "note": "Biome-specific Creeper variants (Better MC signature)" },
+      { "slug": "enderman-overhaul", "category": "mobs", "note": "Biome-specific Enderman variants (Better MC signature)" },
+      { "slug": "mns-moogs-nether-structures", "category": "structures", "note": "Moog's Nether Structures" },
+      { "slug": "mes-moogs-end-structures", "category": "structures", "note": "Moog's End Structures" },
+      { "slug": "yungs-bridges", "category": "structures", "note": "Procedural river and chasm bridges" },
+      { "slug": "yungs-extras", "category": "structures", "note": "Extra desert wells, ruins, and small landmarks" },
+      { "slug": "natures-compass", "category": "qol", "note": "Locate any biome (Sulfur Caves, Primordial Caves, etc.)" },
+      { "slug": "explorers-compass", "category": "qol", "note": "Locate dungeons, towers, and boss structures" },
+      { "slug": "comforts", "category": "qol", "note": "Sleeping bags and hammocks for early exploration" },
+      { "slug": "carry-on", "category": "qol", "note": "Pick up and move chests, barrels, and small mobs" },
+      { "slug": "small-ships", "category": "qol", "note": "Medieval sailing ships for ocean exploration" },
+      { "slug": "farmers-delight", "category": "qol", "note": "Cozy cooking progression with early survival food buffs" }
     ],
+    "shaders": {
+      "defaultEnabled": false,
+      "modrinth": [
+        { "slug": "makeup-ultra-fast-shaders", "tier": "ultra-low", "note": "Best low-end FPS and low heat; shadowless or low profile" },
+        { "slug": "mellow", "tier": "ultra-low", "note": "Warm vanilla+ lighting with minimal GPU load" },
+        { "slug": "miniature-shader", "tier": "potato", "note": "Featherweight shader with near-zero FPS drop" },
+        { "slug": "complementary-reimagined", "tier": "balanced", "note": "Optional for stronger PCs (use Potato or Very Low preset)" }
+      ]
+    },
     "curseforgeManual": [
       {
         "name": "MineUpdate - Backport",

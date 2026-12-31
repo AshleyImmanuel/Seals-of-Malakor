@@ -5,6 +5,6 @@ graphicsMode:0
 cloudStatus:"fast"
 particles:1
 enableVsync:true
-maxFps:120
+maxFps:60
 pauseOnLostFocus:false
 guiScale:2

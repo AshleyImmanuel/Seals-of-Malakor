@@ -171,6 +171,51 @@ foreach ($entry in $manifest.mods.modrinth) {
     Install-ModrinthProjectRecursive -IdOrSlug $entry.slug -IsOptional $isOpt -RequestedBy "manifest"
 }
 
+# Download optional low-end Iris shaderpacks into shaderpacks/ (kept OFF by default via iris.properties)
+if ($IncludeShaders -and $manifest.mods.shaders -and $manifest.mods.shaders.modrinth) {
+    $shaderDir = Join-Path $TargetDir "shaderpacks"
+    if (-not $DryRun) {
+        New-Item -ItemType Directory -Force -Path $shaderDir | Out-Null
+    }
+    Write-Host ""
+    Write-Host "=== Downloading Low-End Shaders (OFF by default) ===" -ForegroundColor Yellow
+    foreach ($sh in $manifest.mods.shaders.modrinth) {
+        try {
+            $gvParam = [uri]::EscapeDataString('["' + $mcVersion + '"]')
+            $ldParam = [uri]::EscapeDataString('["iris"]')
+            $sUrl = "https://api.modrinth.com/v2/project/$($sh.slug)/version?game_versions=$gvParam&loaders=$ldParam"
+            $sVersions = Invoke-RestMethod -Uri $sUrl -Headers $headers -Method Get
+            if (-not $sVersions -or $sVersions.Count -eq 0) {
+                Write-Warning "No Iris $mcVersion shader found for '$($sh.slug)'."
+                continue
+            }
+            $sv = $sVersions | Where-Object { $_.version_type -eq "release" } | Select-Object -First 1
+            if (-not $sv) { $sv = $sVersions[0] }
+            $sf = $sv.files | Where-Object { $_.primary -eq $true } | Select-Object -First 1
+            if (-not $sf) { $sf = $sv.files[0] }
+            $sDest = Join-Path $shaderDir $sf.filename
+            if ($DryRun) {
+                Write-Host "[DRY] shaderpacks/$($sf.filename) ($($sh.tier))" -ForegroundColor Cyan
+                continue
+            }
+            $needsSh = $true
+            if (Test-Path -LiteralPath $sDest) {
+                $eh = Get-FileHash -LiteralPath $sDest -Algorithm SHA512 -ErrorAction SilentlyContinue
+                if ($eh -and $sf.hashes.sha512 -and $eh.Hash.ToLowerInvariant() -eq $sf.hashes.sha512.ToLowerInvariant()) {
+                    Write-Host "[OK]  shaderpacks/$($sf.filename) (already verified)" -ForegroundColor Green
+                    $needsSh = $false
+                }
+            }
+            if ($needsSh) {
+                Write-Host "[GET] shaderpacks/$($sf.filename) ($($sh.tier))" -ForegroundColor White
+                Invoke-WebRequest -Uri $sf.url -Headers $headers -OutFile $sDest -UseBasicParsing
+            }
+        } catch {
+            Write-Warning "Failed to download shader '$($sh.slug)': $($_.Exception.Message)"
+        }
+    }
+}
+
 # Copy conflict-free starter overrides (config/, kubejs/, etc.)
 if (Test-Path $overridesDir) {
     $overrideFiles = Get-ChildItem -Path $overridesDir -File -Recurse
