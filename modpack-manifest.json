@@ -253,6 +253,11 @@
       "path": "config/modernfix-mixins.properties",
       "pattern": "mixin\\.perf\\.dynamic_resources=true",
       "description": "ModernFix dynamic resources must be enabled for low-RAM systems."
+    },
+    {
+      "path": "config/ferritecore-mixin.toml",
+      "pattern": "replacePropertyMap\\s*=\\s*false",
+      "description": "FerriteCore replacePropertyMap must be disabled to prevent FastUtil ClassCastException."
     }
   ]
 }

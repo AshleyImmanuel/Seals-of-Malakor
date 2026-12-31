@@ -1,0 +1,12 @@
+# Seals of Malakor — FerriteCore 7.0.3 safe config (1.21.1 NeoForge)
+# Disables replacePropertyMap / replaceNeighborLookup to prevent FastUtil ClassCastException
+# with Accessories / Goety / dark-magic mixins while keeping all other RAM optimizations active.
+replaceNeighborLookup = false
+replacePropertyMap = false
+compactFastMap = false
+cacheMultipartPredicates = true
+modelSides = true
+blockstateCache = true
+deduplicateBakedQuads = true
+deduplicateModels = true
+flattenItemStackComponents = true
